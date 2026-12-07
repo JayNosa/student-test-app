@@ -1,0 +1,676 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Test Arena</title>
+
+<!-- MATHJAX CONFIGURATION -->
+<script>
+window.MathJax = {
+    tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]']],
+        processEscapes: true
+    },
+    options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+    },
+    startup: {
+        typeset: false
+    }
+};
+</script>
+
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 18px;
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(circle at top left,#5735b5,transparent 40%),
+        radial-gradient(circle at bottom right,#007f86,transparent 40%),
+        linear-gradient(135deg,#080d2e,#17104b,#071b36);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 720px;
+    padding: 28px;
+    border-radius: 25px;
+    background: rgba(255,255,255,.10);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,.18);
+    box-shadow: 0 20px 60px rgba(0,0,0,.4);
+}
+
+h1 {
+    text-align: center;
+    font-family: Georgia,serif;
+    font-style: italic;
+    font-size: 34px;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.subtitle {
+    text-align: center;
+    color: #c8d5ff;
+    margin-bottom: 30px;
+}
+
+input[type=text] {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 12px;
+    margin: 12px 0;
+    font-size: 16px;
+    background: rgba(255,255,255,.95);
+    color: #111;
+}
+
+button {
+    padding: 14px 20px;
+    border: none;
+    border-radius: 12px;
+    background: #00d4ff;
+    color: #10152e;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .2s;
+}
+
+button:active {
+    transform: scale(.97);
+}
+
+button:disabled {
+    opacity: .35;
+    cursor: not-allowed;
+}
+
+.primary {
+    width: 100%;
+    background: linear-gradient(90deg,#00e5ff,#00ffa6);
+    margin-top: 18px;
+    font-size: 17px;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.nav button {
+    flex: 1;
+}
+
+.question-box {
+    background: rgba(0,0,0,.25);
+    padding: 22px;
+    border-radius: 17px;
+    margin-top: 20px;
+    border: 1px solid rgba(255,255,255,.12);
+}
+
+#questionText {
+    font-size: 19px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.option {
+    display: block;
+    padding: 15px;
+    margin: 12px 0;
+    background: rgba(255,255,255,.10);
+    border: 1px solid rgba(255,255,255,.18);
+    border-radius: 12px;
+    cursor: pointer;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.option:has(input:checked) {
+    background: rgba(0,220,255,.25);
+    border-color: #00e5ff;
+}
+
+.option input {
+    margin-right: 12px;
+    accent-color: #00e5ff;
+}
+
+.progress {
+    height: 9px;
+    background: rgba(255,255,255,.2);
+    border-radius: 20px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg,#00e5ff,#00ffae);
+    transition: width .3s;
+}
+
+.result {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.score {
+    font-size: 60px;
+    font-weight: bold;
+    color: #00ffae;
+    margin: 25px;
+}
+
+.result-card {
+    padding: 20px;
+    background: rgba(0,0,0,.2);
+    border-radius: 17px;
+    margin-top: 20px;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 13px 5px;
+    border-bottom: 1px solid rgba(255,255,255,.15);
+    gap: 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+.small {
+    color: #d0d7f5;
+    font-size: 14px;
+}
+
+.status {
+    text-align: center;
+    margin-top: 15px;
+}
+
+mjx-container {
+    color: white !important;
+    max-width: 100%;
+}
+
+mjx-container[display="true"] {
+    margin: 18px 0 !important;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 5px 0;
+}
+
+@media(max-width:480px) {
+    .container {
+        padding: 19px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    #questionText {
+        font-size: 17px;
+    }
+
+    .score {
+        font-size: 48px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Student Test Arena</h1>
+<p class="subtitle">Challenge yourself. Test your knowledge.</p>
+
+<!-- START SCREEN -->
+<section id="startScreen">
+
+<h3>Welcome, Student!</h3>
+
+<label>Enter your full name</label>
+
+<input type="text" id="studentName"
+placeholder="Enter student name" autocomplete="name">
+
+<p class="small" id="loadStatus">Loading questions...</p>
+
+<button class="primary" id="startBtn"
+onclick="startTest()" disabled>
+START TEST
+</button>
+
+</section>
+
+<!-- QUIZ SCREEN -->
+<section id="quizScreen" class="hidden">
+
+<div>
+<span id="questionNumber"></span>
+<span style="float:right" id="answeredCount"></span>
+</div>
+
+<div class="progress">
+<div class="progress-bar" id="progressBar"></div>
+</div>
+
+<div class="question-box">
+
+<h3 id="questionText"></h3>
+
+<div id="options"></div>
+
+</div>
+
+<div class="nav">
+
+<button id="previousBtn" onclick="previousQuestion()">
+Previous
+</button>
+
+<button id="nextBtn" onclick="nextQuestion()">
+Next
+</button>
+
+</div>
+
+<button class="primary" id="finishBtn" onclick="finishTest()">
+FINISH TEST
+</button>
+
+</section>
+
+<!-- RESULT SCREEN -->
+<section id="resultScreen" class="hidden result">
+
+<h2>Congratulations!</h2>
+
+<p>Your test has been completed.</p>
+
+<div class="result-card">
+
+<p>STUDENT NAME</p>
+
+<h2 id="resultName"></h2>
+
+<div class="score" id="resultScore"></div>
+
+<div class="result-row">
+<span>Questions attempted</span>
+<strong id="attemptedResult"></strong>
+</div>
+
+<div class="result-row">
+<span>Correct answers</span>
+<strong id="correctResult"></strong>
+</div>
+
+<div class="result-row">
+<span>Missed questions</span>
+<strong id="missedResult"></strong>
+</div>
+
+</div>
+
+<p id="saveStatus" class="status small">
+Saving result...
+</p>
+
+</section>
+
+</div>
+
+<script>
+
+let questions = [];
+let answers = [];
+let currentQuestion = 0;
+let student = "";
+let saving = false;
+let finished = false;
+
+
+// LOAD QUESTIONS FROM JSON
+async function loadQuestions() {
+
+    const status = document.getElementById("loadStatus");
+
+    try {
+
+        const response = await fetch("/questions.json");
+
+        if (!response.ok) {
+            throw new Error("Unable to load questions.json");
+        }
+
+        const data = await response.json();
+
+        if (!Array.isArray(data) || data.length === 0) {
+            throw new Error("No questions found.");
+        }
+
+        data.forEach((q, index) => {
+
+            if (
+                typeof q.question !== "string" ||
+                !Array.isArray(q.options) ||
+                q.options.length < 2 ||
+                !Number.isInteger(q.answer) ||
+                q.answer < 0 ||
+                q.answer >= q.options.length ||
+                !q.options.every(o => typeof o === "string")
+            ) {
+                throw new Error(
+                    "Invalid question format at question " + (index + 1)
+                );
+            }
+
+        });
+
+        questions = data;
+
+        status.textContent =
+            questions.length + " questions loaded successfully.";
+
+        document.getElementById("startBtn").disabled = false;
+
+    } catch (error) {
+
+        status.textContent = "Error: " + error.message;
+
+    }
+
+}
+
+
+// RENDER LATEX
+async function renderMath(elements) {
+
+    if (!window.MathJax) return;
+
+    try {
+
+        await MathJax.startup.promise;
+        await MathJax.typesetPromise(elements);
+
+    } catch (error) {
+
+        console.error("MathJax error:", error);
+
+    }
+
+}
+
+
+// START TEST
+function startTest() {
+
+    student = document.getElementById("studentName").value.trim();
+
+    if (!student) {
+        alert("Please enter your name.");
+        return;
+    }
+
+    if (questions.length === 0) {
+        alert("No questions are available.");
+        return;
+    }
+
+    answers = new Array(questions.length).fill(null);
+
+    currentQuestion = 0;
+    finished = false;
+    saving = false;
+
+    document.getElementById("startScreen").classList.add("hidden");
+
+    document.getElementById("quizScreen").classList.remove("hidden");
+
+    showQuestion();
+
+}
+
+
+// DISPLAY QUESTION
+async function showQuestion() {
+
+    const q = questions[currentQuestion];
+
+    const questionText = document.getElementById("questionText");
+
+    const options = document.getElementById("options");
+
+    if (window.MathJax && MathJax.typesetClear) {
+        MathJax.typesetClear([questionText, options]);
+    }
+
+    document.getElementById("questionNumber").textContent =
+        "Question " + (currentQuestion + 1) +
+        " of " + questions.length;
+
+    document.getElementById("answeredCount").textContent =
+        answers.filter(a => a !== null).length + " answered";
+
+    questionText.textContent = q.question;
+
+    options.innerHTML = "";
+
+    q.options.forEach((option, index) => {
+
+        const label = document.createElement("label");
+
+        label.className = "option";
+
+        const radio = document.createElement("input");
+
+        radio.type = "radio";
+
+        radio.name = "answer";
+
+        radio.value = index;
+
+        radio.checked = answers[currentQuestion] === index;
+
+        radio.addEventListener("change", () => {
+
+            answers[currentQuestion] = index;
+
+            showQuestion();
+
+        });
+
+        label.appendChild(radio);
+
+        label.appendChild(document.createTextNode(option));
+
+        options.appendChild(label);
+
+    });
+
+    document.getElementById("previousBtn").disabled =
+        currentQuestion === 0;
+
+    document.getElementById("nextBtn").disabled =
+        currentQuestion === questions.length - 1;
+
+    document.getElementById("progressBar").style.width =
+        ((currentQuestion + 1) / questions.length * 100) + "%";
+
+    await renderMath([questionText, options]);
+
+}
+
+
+// PREVIOUS QUESTION
+function previousQuestion() {
+
+    if (currentQuestion > 0) {
+
+        currentQuestion--;
+
+        showQuestion();
+
+    }
+
+}
+
+
+// NEXT QUESTION
+function nextQuestion() {
+
+    if (currentQuestion < questions.length - 1) {
+
+        currentQuestion++;
+
+        showQuestion();
+
+    }
+
+}
+
+
+// FINISH TEST
+async function finishTest() {
+
+    if (saving || finished) return;
+
+    const attempted = answers.filter(a => a !== null).length;
+
+    if (attempted === 0) {
+
+        alert("Please answer at least one question.");
+
+        return;
+
+    }
+
+    const unanswered = questions.length - attempted;
+
+    if (unanswered > 0) {
+
+        const confirmFinish = confirm(
+            "You have " + unanswered +
+            " unanswered questions. Do you want to finish?"
+        );
+
+        if (!confirmFinish) return;
+
+    }
+
+    saving = true;
+    finished = true;
+
+    const score = answers.reduce((total, answer, index) => {
+
+        return total +
+            (answer === questions[index].answer ? 1 : 0);
+
+    }, 0);
+
+    const missed = attempted - score;
+
+    document.getElementById("quizScreen").classList.add("hidden");
+
+    document.getElementById("resultScreen").classList.remove("hidden");
+
+    document.getElementById("resultName").textContent = student;
+
+    document.getElementById("resultScore").textContent =
+        score + " / " + questions.length;
+
+    document.getElementById("attemptedResult").textContent = attempted;
+
+    document.getElementById("correctResult").textContent = score;
+
+    document.getElementById("missedResult").textContent = missed;
+
+    const status = document.getElementById("saveStatus");
+
+    status.textContent = "Saving your result...";
+
+    try {
+
+        const response = await fetch("/save", {
+
+            method: "POST",
+
+            headers: {
+                "Content-Type": "application/json"
+            },
+
+            body: JSON.stringify({
+
+                name: student,
+
+                question_attempted: attempted,
+
+                student_score: score,
+
+                missed: missed
+
+            })
+
+        });
+
+        const data = await response.json();
+
+        if (!response.ok || !data.success) {
+
+            throw new Error(data.message || "Save failed.");
+
+        }
+
+        status.textContent =
+            "Your result has been saved successfully!";
+
+    } catch (error) {
+
+        status.textContent =
+            "Save error: " + error.message;
+
+        saving = false;
+        finished = false;
+
+    }
+
+}
+
+
+// LOAD QUESTIONS WHEN PAGE OPENS
+loadQuestions();
+
+</script>
+
+</body>
+</html>
+

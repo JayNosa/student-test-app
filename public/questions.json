@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What is the capital of Nigeria?",
+    "options": ["Lagos", "Abuja", "Kano", "Ibadan"],
+    "answer": 1
+  },
+  {
+    "question": "What is 5 + 5?",
+    "options": ["8", "9", "10", "15"],
+    "answer": 2
+  },
+  {
+    "question": "Which language is used to style web pages?",
+    "options": ["HTML", "CSS", "Python", "SQL"],
+    "answer": 1
+  }
+]
