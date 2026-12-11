@@ -1,102 +1,302 @@
 [
   {
-    "question": "Find the next term in the sequence: 3, 6, 9, 12, ...",
-    "options": ["13", "14", "15", "18"],
+    "question": "Write 3,456,789 in words.",
+    "options": ["Three million, four hundred and fifty-six thousand, seven hundred and eighty-nine", "Three hundred and forty-five million, six hundred and seventy-eight thousand, nine hundred", "Three million, four hundred and sixty-five thousand, seven hundred and eighty-nine", "Three million, five hundred and forty-six thousand, seven hundred and eighty-nine"],
+    "answer": 0
+  },
+  {
+    "question": "Which number represents five million, two hundred and thirty-four thousand, six hundred and seventy-eight?",
+    "options": ["5,243,678", "5,234,678", "5,324,678", "5,234,768"],
+    "answer": 1
+  },
+  {
+    "question": "Write 49 in Roman numerals.",
+    "options": ["XXXXIX", "IL", "XLIX", "LIX"],
     "answer": 2
   },
   {
-    "question": "Find the 10th term of the sequence 2, 5, 8, 11, ...",
-    "options": ["26", "27", "29", "30"],
-    "answer": 2
+    "question": "What is the value of MCMXCIV in Hindu-Arabic numerals?",
+    "options": ["1,999", "1,994", "1,944", "1,984"],
+    "answer": 1
   },
   {
-    "question": "Find the common difference of the arithmetic progression: 15, 11, 7, 3, ...",
-    "options": ["-2", "-3", "-4", "-5"],
-    "answer": 2
+    "question": "Evaluate 4,567,890 + 3,245,678.",
+    "options": ["7,813,568", "7,803,568", "7,823,568", "7,812,568"],
+    "answer": 0
   },
   {
-    "question": "Find the 15th term of an arithmetic progression whose first term is 4 and common difference is 3.",
-    "options": ["43", "44", "45", "46"],
+    "question": "Subtract 2,456,789 from 8,000,000.",
+    "options": ["5,543,211", "5,453,211", "5,543,221", "5,533,211"],
+    "answer": 0
+  },
+  {
+    "question": "Calculate 3/4 + 2/5.",
+    "options": ["3/20", "5/9", "11/20", "23/20"],
     "answer": 3
   },
   {
-    "question": "Find the sum of the first 10 terms of the arithmetic progression: 2, 4, 6, 8, ...",
-    "options": ["100", "110", "120", "130"],
+    "question": "Find 7/8 - 1/4.",
+    "options": ["5/8", "6/8", "3/4", "1/2"],
     "answer": 0
   },
   {
-    "question": "Find the common ratio of the geometric progression: 3, 6, 12, 24, ...",
-    "options": ["2", "3", "4", "6"],
+    "question": "Calculate 2/3 × 3/5.",
+    "options": ["2/5", "5/8", "6/8", "1/5"],
     "answer": 0
   },
   {
-    "question": "Find the 6th term of the geometric progression: 2, 6, 18, 54, ...",
-    "options": ["162", "243", "486", "729"],
+    "question": "Find the value of 3/4 ÷ 2/5.",
+    "options": ["15/8", "6/20", "8/15", "5/6"],
+    "answer": 0
+  },
+  {
+    "question": "Calculate 12.45 + 8.76.",
+    "options": ["11.21", "20.21", "21.21", "22.21"],
     "answer": 2
   },
   {
-    "question": "Find the sum of the first 4 terms of the geometric progression: 2, 4, 8, 16, ...",
-    "options": ["28", "30", "32", "34"],
+    "question": "Find 35.8 - 17.65.",
+    "options": ["18.15", "18.25", "17.15", "19.15"],
+    "answer": 0
+  },
+  {
+    "question": "Calculate 4.25 × 3.2.",
+    "options": ["13.6", "12.6", "14.6", "13.2"],
+    "answer": 0
+  },
+  {
+    "question": "Evaluate 84.6 ÷ 6.",
+    "options": ["14.6", "14.1", "13.1", "15.1"],
     "answer": 1
   },
   {
-    "question": "A quantity has an actual value of 50 but is measured as 48. Find the absolute error.",
-    "options": ["1", "2", "3", "4"],
+    "question": "Calculate 347 × 26.",
+    "options": ["9,022", "9,122", "8,922", "9,012"],
+    "answer": 0
+  },
+  {
+    "question": "Find the product of 425 and 36.",
+    "options": ["15,320", "15,200", "14,300", "15,300"],
+    "answer": 3
+  },
+  {
+    "question": "Find 25% of 800.",
+    "options": ["200", "250", "150", "100"],
+    "answer": 0
+  },
+  {
+    "question": "A student scored 72 marks out of 90. Find the percentage score.",
+    "options": ["80%", "75%", "85%", "90%"],
+    "answer": 0
+  },
+  {
+    "question": "Increase 400 by 15%.",
+    "options": ["440", "415", "450", "460"],
+    "answer": 3
+  },
+  {
+    "question": "A shirt costs ₦8,000 and is sold at a discount of 20%. Find the selling price.",
+    "options": ["₦6,400", "₦6,800", "₦7,000", "₦6,000"],
+    "answer": 0
+  },
+  {
+    "question": "Find the mean of 4, 6, 8, 10 and 12.",
+    "options": ["8", "7", "9", "10"],
+    "answer": 0
+  },
+  {
+    "question": "Find the median of 3, 7, 9, 11 and 15.",
+    "options": ["9", "7", "11", "10"],
+    "answer": 0
+  },
+  {
+    "question": "Find the mode of 2, 4, 5, 4, 6, 4, 7 and 5.",
+    "options": ["4", "5", "6", "7"],
+    "answer": 0
+  },
+  {
+    "question": "Find the mean of 12, 15, 18 and 25.",
+    "options": ["17.9", "18", "16.5", "17.5"],
+    "answer": 3
+  },
+  {
+    "question": "Evaluate 8 + 4 × 3.",
+    "options": ["20", "36", "24", "32"],
+    "answer": 0
+  },
+  {
+    "question": "Evaluate (18 - 6) ÷ 3 + 5.",
+    "options": ["9", "7", "11", "8"],
+    "answer": 0
+  },
+  {
+    "question": "Simplify 5 + 24 ÷ 6 × 2.",
+    "options": ["13", "9", "15", "17"],
+    "answer": 0
+  },
+  {
+    "question": "Evaluate 3² + 4 × 5 - 6.",
+    "options": ["23", "29", "25", "19"],
+    "answer": 0
+  },
+  {
+    "question": "Find the next number in the sequence 3, 7, 11, 15, ...",
+    "options": ["19", "18", "20", "21"],
+    "answer": 0
+  },
+  {
+    "question": "Find the next two numbers in the sequence 2, 4, 8, 16, ...",
+    "options": ["32, 64", "24, 32", "20, 24", "30, 60"],
+    "answer": 0
+  },
+  {
+    "question": "Find the 10th term of the arithmetic progression 5, 8, 11, 14, ...",
+    "options": ["52", "32", "35", "29"],
     "answer": 1
   },
   {
-    "question": "A student measures a length as 96 cm instead of the actual length of 100 cm. Find the percentage error.",
-    "options": ["2%", "3%", "4%", "5%"],
+    "question": "Find the common difference of the arithmetic progression 12, 17, 22, 27, ...",
+    "options": ["5", "4", "6", "7"],
+    "answer": 0
+  },
+  {
+    "question": "Find the 6th term of the geometric progression 2, 6, 18, 54, ...",
+    "options": ["486", "162", "324", "729"],
+    "answer": 0
+  },
+  {
+    "question": "Find the common ratio of the geometric progression 5, 15, 45, 135, ...",
+    "options": ["3", "2", "4", "5"],
+    "answer": 0
+  },
+  {
+    "question": "A measured length is 48 cm while its actual length is 50 cm. Find the percentage error.",
+    "options": ["4%", "2%", "5%", "10%"],
+    "answer": 0
+  },
+  {
+    "question": "The actual value of a quantity is 80 while its measured value is 84. Find the percentage error.",
+    "options": ["6%", "4%", "5%", "8%"],
     "answer": 2
   },
   {
-    "question": "A value of 80 is approximated as 84. Find the percentage error.",
-    "options": ["2%", "4%", "5%", "8%"],
+    "question": "Round 7,846 to the nearest hundred.",
+    "options": ["7,850", "7,900", "7,800", "7,000"],
     "answer": 2
   },
   {
     "question": "Express 0.006784 correct to 2 significant figures.",
-    "options": ["0.0067", "0.0068", "0.0070", "0.00678"],
-    "answer": 1
+    "options": ["0.00678", "0.0067", "0.0070", "0.0068"],
+    "answer": 3
   },
   {
-    "question": "Round 48.765 to 2 decimal places.",
-    "options": ["48.76", "48.77", "48.75", "48.80"],
-    "answer": 1
+    "question": "Round 45.6789 to 2 decimal places.",
+    "options": ["45.68", "45.67", "45.70", "45.60"],
+    "answer": 0
   },
   {
-    "question": "Express 7,856 correct to 3 significant figures.",
-    "options": ["7,850", "7,860", "7,800", "7,900"],
-    "answer": 1
+    "question": "Express 8,765,432 correct to 3 significant figures.",
+    "options": ["8,770,000", "8,760,000", "8,765,000", "8,800,000"],
+    "answer": 0
   },
   {
-    "question": "Round 125.6789 to 3 decimal places.",
-    "options": ["125.678", "125.679", "125.680", "125.677"],
-    "answer": 1
-  },
-  {
-    "question": "Solve the quadratic equation x² - 5x + 6 = 0.",
-    "options": ["x = 1 or 6", "x = 2 or 3", "x = -2 or -3", "x = 3 or 4"],
-    "answer": 1
+    "question": "Solve x² - 5x + 6 = 0.",
+    "options": ["x = 2 or x = 3", "x = 1 or x = 6", "x = -2 or x = -3", "x = 2 or x = -3"],
+    "answer": 0
   },
   {
     "question": "Solve x² - 9 = 0.",
-    "options": ["x = 3 only", "x = -3 only", "x = ±3", "x = ±9"],
-    "answer": 2
-  },
-  {
-    "question": "Find the roots of the quadratic equation x² + 7x + 12 = 0.",
-    "options": ["x = -3 or -4", "x = 3 or 4", "x = -2 or -6", "x = 2 or 6"],
+    "options": ["x = 3 or x = -3", "x = 3 or x = 0", "x = 9 or x = -9", "x = 3 or x = 9"],
     "answer": 0
   },
   {
-    "question": "Which of the following is the correct quadratic formula for solving ax² + bx + c = 0?",
-    "options": ["x = (-b ± √(b² - 4ac))/(2a)", "x = (b ± √(b² + 4ac))/(2a)", "x = (-b ± √(b² + 4ac))/a", "x = (-b ± √(b² - 4ac))/a"],
+    "question": "Find the roots of x² + 5x + 6 = 0.",
+    "options": ["x = -2 or x = -3", "x = 2 or x = 3", "x = -1 or x = -6", "x = 1 or x = 6"],
     "answer": 0
   },
   {
-    "question": "Solve the equation 2x² - 8x = 0.",
-    "options": ["x = 0 or 2", "x = 0 or 4", "x = 2 or 4", "x = -2 or 4"],
+    "question": "Solve x² - 7x + 12 = 0.",
+    "options": ["x = 3 or x = 4", "x = 2 or x = 6", "x = -3 or x = -4", "x = 1 or x = 12"],
+    "answer": 0
+  },
+  {
+    "question": "Which of the following is the general form of a quadratic equation?",
+    "options": ["ax² + bx + c = 0, where a ≠ 0", "ax + b = 0", "ax³ + bx² + c = 0", "ax² + c = 1"],
+    "answer": 0
+  },
+  {
+    "question": "Find the value of x if x² = 49.",
+    "options": ["x = ±7", "x = 7 only", "x = 49", "x = ±49"],
+    "answer": 0
+  },
+  {
+    "question": "Evaluate 2/3 + 1/6.",
+    "options": ["4/6", "3/9", "1/2", "5/6"],
+    "answer": 3
+  },
+  {
+    "question": "Calculate 5/6 - 1/3.",
+    "options": ["1/2", "2/3", "4/3", "1/3"],
+    "answer": 0
+  },
+  {
+    "question": "Multiply 3/5 by 10/9.",
+    "options": ["2/3", "3/2", "5/3", "1/3"],
+    "answer": 0
+  },
+  {
+    "question": "Find 15% of 240.",
+    "options": ["36", "30", "40", "24"],
+    "answer": 0
+  },
+  {
+    "question": "The mean of five numbers is 12. Find their total sum.",
+    "options": ["65", "50", "55", "60"],
+    "answer": 3
+  },
+  {
+    "question": "Find the median of 8, 3, 10, 5, 7 and 9.",
+    "options": ["7.5", "7", "8", "6.5"],
+    "answer": 0
+  },
+  {
+    "question": "Find the next term in the sequence 1, 4, 9, 16, 25, ...",
+    "options": ["36", "30", "35", "49"],
+    "answer": 0
+  },
+  {
+    "question": "Find the sum of the first 5 terms of the arithmetic progression 2, 5, 8, 11, ...",
+    "options": ["50", "35", "45", "40"],
+    "answer": 3
+  },
+  {
+    "question": "Find the 5th term of the geometric progression 3, 6, 12, 24, ...",
+    "options": ["48", "86", "72", "36"],
+    "answer": 3
+  },
+  {
+    "question": "Evaluate 36 ÷ 4 + 3 × 5.",
+    "options": ["24", "18", "30", "20"],
+    "answer": 0
+  },
+  {
+    "question": "Round 19.876 to 1 decimal place.",
+    "options": ["19.9", "19.8", "20.0", "19.87"],
+    "answer": 0
+  },
+  {
+    "question": "Express 0.004567 to 2 significant figures.",
+    "options": ["0.0056", "0.0046", "0.00457", "0.0050"],
     "answer": 1
+  },
+  {
+    "question": "If x² + 2x - 8 = 0, find the roots.",
+    "options": ["x = 2 or x = -4", "x = -2 or x = 4", "x = 4 or x = 2", "x = -4 or x = -2"],
+    "answer": 0
+  },
+  {
+    "question": "Solve x² - 4x - 5 = 0.",
+    "options": ["x = 5 or x = -1", "x = -5 or x = 1", "x = 4 or x = -5", "x = 1 or x = 5"],
+    "answer": 0
   }
 ]
