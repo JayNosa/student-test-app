@@ -1,28 +1,33 @@
 [
   {
-    "question": "Simplify 2³ × 2⁴.",
-    "options": ["2⁷", "2¹²", "2¹", "2⁶"],
+    "question": "Simplify 2^3 × 2^4.",
+    "options": ["2^7", "2^12", "2^1", "2^9"],
     "answer": 0
   },
   {
-    "question": "Evaluate 5⁰ + 2³.",
-    "options": ["7", "8", "9", "10"],
+    "question": "Evaluate 3^4 ÷ 3^2.",
+    "options": ["3", "9", "27", "81"],
+    "answer": 1
+  },
+  {
+    "question": "Evaluate (2^3)^2.",
+    "options": ["16", "32", "64", "128"],
     "answer": 2
   },
   {
-    "question": "Simplify 3⁵ ÷ 3².",
-    "options": ["3²", "3³", "3⁷", "3¹⁰"],
+    "question": "Simplify 5^0 + 2^3.",
+    "options": ["8", "9", "10", "7"],
     "answer": 1
   },
   {
-    "question": "Evaluate 16^(1/2).",
-    "options": ["2", "4", "8", "16"],
-    "answer": 1
+    "question": "Express 1/16 as a power of 2.",
+    "options": ["2^-2", "2^-3", "2^-4", "2^4"],
+    "answer": 2
   },
   {
-    "question": "Simplify (2³)².",
-    "options": ["2⁵", "2⁶", "2⁹", "2⁸"],
-    "answer": 1
+    "question": "If 2^x = 32, find x.",
+    "options": ["3", "4", "5", "6"],
+    "answer": 2
   },
   {
     "question": "Evaluate log₁₀ 1000.",
@@ -30,9 +35,9 @@
     "answer": 1
   },
   {
-    "question": "If log₂ 32 = x, find x.",
-    "options": ["4", "5", "6", "8"],
-    "answer": 1
+    "question": "Evaluate log₂ 16.",
+    "options": ["2", "3", "4", "8"],
+    "answer": 2
   },
   {
     "question": "Evaluate log₃ 81.",
@@ -40,23 +45,43 @@
     "answer": 2
   },
   {
-    "question": "Given log₁₀ 2 = 0.3010, find log₁₀ 20.",
-    "options": ["0.3010", "1.3010", "2.3010", "0.6020"],
+    "question": "Find the value of log₁₀ 1.",
+    "options": ["0", "1", "10", "-1"],
+    "answer": 0
+  },
+  {
+    "question": "If log₂ x = 5, find x.",
+    "options": ["10", "16", "25", "32"],
+    "answer": 3
+  },
+  {
+    "question": "Evaluate log₅ 25 + log₅ 125.",
+    "options": ["3", "4", "5", "6"],
     "answer": 1
   },
   {
     "question": "Simplify √50.",
-    "options": ["5√2", "2√5", "10√5", "25√2"],
+    "options": ["5√2", "2√5", "10√2", "25√2"],
     "answer": 0
   },
   {
-    "question": "Simplify 3√2 + 5√2.",
-    "options": ["8√4", "15√2", "8√2", "2√2"],
+    "question": "Simplify √72.",
+    "options": ["6√2", "4√3", "3√8", "8√2"],
+    "answer": 0
+  },
+  {
+    "question": "Evaluate √49 + √16.",
+    "options": ["9", "10", "11", "12"],
     "answer": 2
   },
   {
-    "question": "Evaluate √81 + √16.",
-    "options": ["11", "12", "13", "14"],
+    "question": "Simplify 3√2 + 5√2.",
+    "options": ["8√2", "15√2", "8√4", "2√2"],
+    "answer": 0
+  },
+  {
+    "question": "Simplify √3 × √12.",
+    "options": ["3", "4", "6", "12"],
     "answer": 2
   },
   {
@@ -65,48 +90,63 @@
     "answer": 0
   },
   {
-    "question": "Simplify √12 × √3.",
-    "options": ["3", "6", "9", "12"],
+    "question": "Round 47.836 to 2 significant figures.",
+    "options": ["47", "48", "47.8", "50"],
     "answer": 1
   },
   {
-    "question": "Express 0.006784 correct to 2 significant figures.",
+    "question": "Express 0.006784 to 2 significant figures.",
     "options": ["0.0067", "0.0068", "0.0070", "0.00678"],
     "answer": 1
   },
   {
-    "question": "Round 45,678 to 3 significant figures.",
-    "options": ["45,600", "45,700", "46,000", "45,680"],
+    "question": "Round 8956 to 3 significant figures.",
+    "options": ["8950", "8960", "9000", "8900"],
     "answer": 1
   },
   {
-    "question": "Express 8.946 correct to 2 decimal places.",
-    "options": ["8.94", "8.95", "8.90", "9.00"],
+    "question": "Express 36.495 to 3 significant figures.",
+    "options": ["36.4", "36.5", "36.49", "36.50"],
     "answer": 1
   },
   {
-    "question": "Round 0.07856 to 3 significant figures.",
-    "options": ["0.0785", "0.0786", "0.0790", "0.0780"],
+    "question": "What is 0.004567 correct to 2 significant figures?",
+    "options": ["0.0045", "0.0046", "0.00457", "0.0050"],
     "answer": 1
   },
   {
-    "question": "Expand (x + 5)(x - 5).",
-    "options": ["x² + 25", "x² - 25", "x² - 10x + 25", "x² + 10x + 25"],
+    "question": "Round 72549 to 2 significant figures.",
+    "options": ["72000", "73000", "72500", "70000"],
     "answer": 1
   },
   {
-    "question": "Factorise x² - 49.",
-    "options": ["(x - 7)(x + 7)", "(x - 49)(x + 1)", "(x - 7)²", "(x + 7)²"],
+    "question": "Expand (x + 3)(x - 3).",
+    "options": ["x² + 9", "x² - 9", "x² - 6x + 9", "x² + 6x + 9"],
+    "answer": 1
+  },
+  {
+    "question": "Factorise x² - 25.",
+    "options": ["(x - 5)(x + 5)", "(x - 25)(x + 1)", "(x - 5)²", "(x + 5)²"],
     "answer": 0
   },
   {
-    "question": "Simplify (2x + 3)(2x - 3).",
-    "options": ["4x² + 9", "4x² - 9", "4x² - 12x + 9", "2x² - 9"],
-    "answer": 1
+    "question": "Simplify 4x² - 49.",
+    "options": ["(2x - 7)(2x + 7)", "(4x - 7)(x + 7)", "(2x - 7)²", "(4x + 7)(x - 7)"],
+    "answer": 0
   },
   {
     "question": "Factorise 9a² - 16b².",
-    "options": ["(3a - 4b)(3a + 4b)", "(9a - 16b)(a + b)", "(3a - 4b)²", "(3a + 4b)²"],
+    "options": ["(3a - 4b)(3a + 4b)", "(9a - 4b)(a + 4b)", "(3a - 4b)²", "(9a + 16b)(a - b)"],
+    "answer": 0
+  },
+  {
+    "question": "Expand (2x + 5)(2x - 5).",
+    "options": ["4x² + 25", "4x² - 25", "4x² - 20x + 25", "2x² - 25"],
+    "answer": 1
+  },
+  {
+    "question": "Factorise 25m² - 81n².",
+    "options": ["(5m - 9n)(5m + 9n)", "(25m - 9n)(m + 9n)", "(5m - 9n)²", "(5m + 9n)²"],
     "answer": 0
   },
   {
@@ -115,14 +155,19 @@
     "answer": 2
   },
   {
-    "question": "Find the common difference of 12, 9, 6, 3, ...",
-    "options": ["3", "-3", "-6", "6"],
-    "answer": 1
+    "question": "Find the common difference of 12, 17, 22, 27, ...",
+    "options": ["3", "4", "5", "6"],
+    "answer": 2
   },
   {
-    "question": "Find the nth term of the sequence 5, 8, 11, 14, ...",
-    "options": ["3n + 2", "3n + 5", "5n + 3", "2n + 3"],
+    "question": "Find the nth term of the sequence 2, 5, 8, 11, ...",
+    "options": ["3n - 1", "3n + 1", "2n + 3", "n + 3"],
     "answer": 0
+  },
+  {
+    "question": "Find the 15th term of the AP 5, 8, 11, 14, ...",
+    "options": ["44", "45", "47", "50"],
+    "answer": 2
   },
   {
     "question": "Find the sum of the first 10 terms of 2, 4, 6, 8, ...",
@@ -130,44 +175,54 @@
     "answer": 0
   },
   {
-    "question": "Evaluate 18 ÷ 3 × 2 + 4.",
-    "options": ["7", "10", "16", "20"],
+    "question": "Which of the following is an arithmetic progression?",
+    "options": ["2, 4, 8, 16", "3, 6, 9, 12", "1, 2, 4, 7", "5, 10, 20, 40"],
+    "answer": 1
+  },
+  {
+    "question": "Evaluate 8 + 4 × 3.",
+    "options": ["36", "20", "24", "32"],
+    "answer": 1
+  },
+  {
+    "question": "Evaluate (15 - 3) ÷ 4 + 5.",
+    "options": ["7", "8", "9", "10"],
     "answer": 2
   },
   {
-    "question": "Evaluate 5 + 3 × (8 - 4).",
-    "options": ["17", "32", "20", "12"],
+    "question": "Simplify 20 - 12 ÷ 3 × 2.",
+    "options": ["12", "16", "18", "8"],
     "answer": 0
   },
   {
-    "question": "Evaluate 36 ÷ 6 + 4 × 3.",
-    "options": ["18", "30", "15", "24"],
-    "answer": 0
-  },
-  {
-    "question": "Evaluate 20 - 12 ÷ 3 + 2.",
-    "options": ["14", "16", "18", "12"],
-    "answer": 0
-  },
-  {
-    "question": "Calculate 2.35 + 4.78.",
-    "options": ["7.03", "7.13", "6.13", "7.23"],
-    "answer": 1
-  },
-  {
-    "question": "Calculate 12.56 + 8.79.",
-    "options": ["21.25", "21.35", "20.35", "22.35"],
-    "answer": 1
-  },
-  {
-    "question": "Find the product of 2.4 and 0.5.",
-    "options": ["1.0", "1.2", "1.5", "2.0"],
-    "answer": 1
-  },
-  {
-    "question": "Calculate 3.25 × 1.2.",
-    "options": ["3.50", "3.80", "3.90", "4.20"],
+    "question": "Evaluate 3 + 2 × (8 - 5)².",
+    "options": ["15", "18", "21", "27"],
     "answer": 2
+  },
+  {
+    "question": "Evaluate 48 ÷ (6 × 2) + 7.",
+    "options": ["9", "10", "11", "12"],
+    "answer": 1
+  },
+  {
+    "question": "Calculate 12.45 + 3.78.",
+    "options": ["15.23", "16.23", "16.13", "15.13"],
+    "answer": 1
+  },
+  {
+    "question": "Find 4.25 × 2.4.",
+    "options": ["9.2", "10.2", "10.5", "11.2"],
+    "answer": 1
+  },
+  {
+    "question": "Calculate 0.75 + 1.125 + 2.5.",
+    "options": ["4.125", "4.375", "4.25", "3.875"],
+    "answer": 0
+  },
+  {
+    "question": "Find the product of 0.6 and 0.08.",
+    "options": ["0.48", "0.048", "0.0048", "4.8"],
+    "answer": 1
   },
   {
     "question": "Solve 3x + 5 = 20.",
@@ -175,24 +230,29 @@
     "answer": 2
   },
   {
-    "question": "Solve 2x - 7 = 11.",
-    "options": ["7", "8", "9", "10"],
+    "question": "Solve 5x - 7 = 18.",
+    "options": ["3", "4", "5", "6"],
     "answer": 2
   },
   {
-    "question": "Solve 5(x - 2) = 20.",
+    "question": "Solve 2(x + 4) = 18.",
     "options": ["4", "5", "6", "7"],
+    "answer": 1
+  },
+  {
+    "question": "Find x if 4x + 3 = 2x + 13.",
+    "options": ["3", "4", "5", "6"],
     "answer": 2
   },
   {
-    "question": "If 2x + 3 = x + 9, find x.",
-    "options": ["4", "5", "6", "7"],
-    "answer": 2
-  },
-  {
-    "question": "Solve x/3 + 2 = 7.",
+    "question": "Solve x/3 + 4 = 9.",
     "options": ["12", "15", "18", "21"],
     "answer": 1
+  },
+  {
+    "question": "If 2x - 5 = 3x + 2, find x.",
+    "options": ["-7", "-5", "5", "7"],
+    "answer": 0
   },
   {
     "question": "Find the remainder when 17 is divided by 5.",
@@ -200,19 +260,24 @@
     "answer": 1
   },
   {
-    "question": "What is the value of 23 mod 6?",
+    "question": "What is 14 mod 4?",
+    "options": ["1", "2", "3", "4"],
+    "answer": 1
+  },
+  {
+    "question": "If 23 ≡ x (mod 6), find x, where 0 ≤ x < 6.",
     "options": ["3", "4", "5", "6"],
     "answer": 0
   },
   {
-    "question": "If x ≡ 2 (mod 5), which of the following could be the value of x?",
-    "options": ["11", "12", "13", "14"],
+    "question": "Find the value of (8 + 7) mod 5.",
+    "options": ["1", "2", "3", "4"],
     "answer": 1
   },
   {
-    "question": "Find the remainder when 35 + 18 is divided by 7.",
-    "options": ["3", "4", "5", "6"],
-    "answer": 1
+    "question": "What is the value of 2^5 in base ten?",
+    "options": ["16", "25", "32", "64"],
+    "answer": 2
   },
   {
     "question": "Convert 1011₂ to base ten.",
@@ -225,78 +290,18 @@
     "answer": 0
   },
   {
-    "question": "Convert 34₅ to base ten.",
-    "options": ["17", "19", "20", "21"],
-    "answer": 1
-  },
-  {
-    "question": "Express 19₁₀ in base three.",
-    "options": ["201₃", "202₃", "210₃", "211₃"],
-    "answer": 1
-  },
-  {
-    "question": "Add 101₂ and 11₂.",
-    "options": ["110₂", "111₂", "1000₂", "1010₂"],
-    "answer": 2
-  },
-  {
     "question": "Evaluate 23₄ + 12₄.",
-    "options": ["31₄", "101₄", "102₄", "111₄"],
+    "options": ["31₄", "101₄", "35₄", "41₄"],
     "answer": 1
   },
   {
-    "question": "Find x if 12₃ = x₁₀.",
+    "question": "If 21ₓ = 13₁₀, find the value of x.",
     "options": ["4", "5", "6", "7"],
     "answer": 1
   },
   {
-    "question": "Solve 10ₓ = 12₄, where x is the base.",
+    "question": "Solve 12ₓ + 3ₓ = 20ₓ for x.",
     "options": ["4", "5", "6", "7"],
-    "answer": 2
-  },
-  {
-    "question": "Solve 21ₓ = 13₅, where x is the base.",
-    "options": ["3", "4", "5", "6"],
     "answer": 1
-  },
-  {
-    "question": "If 13ₓ = 8₁₀, find x.",
-    "options": ["4", "5", "6", "7"],
-    "answer": 0
-  },
-  {
-    "question": "Find the value of x if 24ₓ = 14₁₀.",
-    "options": ["3", "4", "5", "6"],
-    "answer": 1
-  },
-  {
-    "question": "Convert 1111₂ to base ten.",
-    "options": ["13", "14", "15", "16"],
-    "answer": 2
-  },
-  {
-    "question": "Evaluate 3⁴ ÷ 3² × 3.",
-    "options": ["9", "18", "27", "81"],
-    "answer": 2
-  },
-  {
-    "question": "Simplify √75 - √12.",
-    "options": ["3√3", "√3", "2√3", "5√3"],
-    "answer": 2
-  },
-  {
-    "question": "Find the 15th term of the arithmetic progression 4, 9, 14, 19, ...",
-    "options": ["69", "74", "79", "84"],
-    "answer": 1
-  },
-  {
-    "question": "Solve 4x + 6 = 2x + 18.",
-    "options": ["4", "5", "6", "7"],
-    "answer": 2
-  },
-  {
-    "question": "Calculate 0.25 × 0.8 + 1.5.",
-    "options": ["1.5", "1.6", "1.7", "1.8"],
-    "answer": 2
   }
 ]
