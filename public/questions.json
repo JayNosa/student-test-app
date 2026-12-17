@@ -1,307 +1,302 @@
 [
   {
-    "question": "Which of the following is a proper noun?",
-    "options": ["City", "Lagos", "School", "Teacher"],
-    "answer": 1
-  },
-  {
-    "question": "Identify the adjective in this sentence: The beautiful girl won the competition.",
-    "options": ["Girl", "Won", "Beautiful", "Competition"],
-    "answer": 2
-  },
-  {
-    "question": "Which of the following is an adverb?",
-    "options": ["Quickly", "Beautiful", "Honesty", "Teacher"],
+    "question": "Simplify 2³ × 2⁴.",
+    "options": ["2⁷", "2¹²", "2¹", "2⁶"],
     "answer": 0
   },
   {
-    "question": "Identify the pronoun in this sentence: They visited the hospital yesterday.",
-    "options": ["Visited", "Hospital", "Yesterday", "They"],
-    "answer": 3
-  },
-  {
-    "question": "Which of the following is a transitive verb?",
-    "options": ["Sleep", "Carry", "Arrive", "Laugh"],
-    "answer": 1
-  },
-  {
-    "question": "Choose the correct tense: She _____ to school every day.",
-    "options": ["Go", "Going", "Goes", "Gone"],
+    "question": "Evaluate 5⁰ + 2³.",
+    "options": ["7", "8", "9", "10"],
     "answer": 2
   },
   {
-    "question": "By the time we arrived, the teacher _____ the lesson.",
-    "options": ["Has started", "Had started", "Starts", "Will start"],
+    "question": "Simplify 3⁵ ÷ 3².",
+    "options": ["3²", "3³", "3⁷", "3¹⁰"],
     "answer": 1
   },
   {
-    "question": "I _____ my assignment before my father returned.",
-    "options": ["Have completed", "Had completed", "Complete", "Will complete"],
+    "question": "Evaluate 16^(1/2).",
+    "options": ["2", "4", "8", "16"],
     "answer": 1
   },
   {
-    "question": "They _____ football when it started raining.",
-    "options": ["Play", "Have played", "Were playing", "Will play"],
+    "question": "Simplify (2³)².",
+    "options": ["2⁵", "2⁶", "2⁹", "2⁸"],
+    "answer": 1
+  },
+  {
+    "question": "Evaluate log₁₀ 1000.",
+    "options": ["2", "3", "4", "10"],
+    "answer": 1
+  },
+  {
+    "question": "If log₂ 32 = x, find x.",
+    "options": ["4", "5", "6", "8"],
+    "answer": 1
+  },
+  {
+    "question": "Evaluate log₃ 81.",
+    "options": ["2", "3", "4", "5"],
     "answer": 2
   },
   {
-    "question": "If I had known about the meeting, I _____ attended it.",
-    "options": ["Will have", "Would have", "Would", "Shall have"],
+    "question": "Given log₁₀ 2 = 0.3010, find log₁₀ 20.",
+    "options": ["0.3010", "1.3010", "2.3010", "0.6020"],
     "answer": 1
   },
   {
-    "question": "Choose the correct article: She bought _____ umbrella yesterday.",
-    "options": ["A", "An", "The", "No article"],
-    "answer": 1
-  },
-  {
-    "question": "He is _____ honest man.",
-    "options": ["A", "An", "The", "No article"],
-    "answer": 1
-  },
-  {
-    "question": "I saw _____ European tourist at the airport.",
-    "options": ["A", "An", "The", "No article"],
+    "question": "Simplify √50.",
+    "options": ["5√2", "2√5", "10√5", "25√2"],
     "answer": 0
   },
   {
-    "question": "Which figure of speech is used in this sentence: The wind whispered through the trees.",
-    "options": ["Simile", "Personification", "Hyperbole", "Irony"],
-    "answer": 1
+    "question": "Simplify 3√2 + 5√2.",
+    "options": ["8√4", "15√2", "8√2", "2√2"],
+    "answer": 2
   },
   {
-    "question": "Identify the figure of speech in: He is as brave as a lion.",
-    "options": ["Metaphor", "Simile", "Personification", "Oxymoron"],
-    "answer": 1
+    "question": "Evaluate √81 + √16.",
+    "options": ["11", "12", "13", "14"],
+    "answer": 2
   },
   {
-    "question": "The statement 'I have told you a million times' is an example of _____",
-    "options": ["Hyperbole", "Irony", "Alliteration", "Euphemism"],
+    "question": "Rationalise the denominator of 3/√3.",
+    "options": ["√3", "3√3", "1/3", "√6"],
     "answer": 0
   },
   {
-    "question": "Which figure of speech is used in: The classroom was a zoo?",
-    "options": ["Simile", "Metaphor", "Pun", "Onomatopoeia"],
+    "question": "Simplify √12 × √3.",
+    "options": ["3", "6", "9", "12"],
     "answer": 1
   },
   {
-    "question": "Choose the word nearest in meaning to 'Abundant'.",
-    "options": ["Scarce", "Plentiful", "Limited", "Insufficient"],
+    "question": "Express 0.006784 correct to 2 significant figures.",
+    "options": ["0.0067", "0.0068", "0.0070", "0.00678"],
     "answer": 1
   },
   {
-    "question": "Choose the synonym of 'Reluctant'.",
-    "options": ["Unwilling", "Excited", "Eager", "Willing"],
+    "question": "Round 45,678 to 3 significant figures.",
+    "options": ["45,600", "45,700", "46,000", "45,680"],
+    "answer": 1
+  },
+  {
+    "question": "Express 8.946 correct to 2 decimal places.",
+    "options": ["8.94", "8.95", "8.90", "9.00"],
+    "answer": 1
+  },
+  {
+    "question": "Round 0.07856 to 3 significant figures.",
+    "options": ["0.0785", "0.0786", "0.0790", "0.0780"],
+    "answer": 1
+  },
+  {
+    "question": "Expand (x + 5)(x - 5).",
+    "options": ["x² + 25", "x² - 25", "x² - 10x + 25", "x² + 10x + 25"],
+    "answer": 1
+  },
+  {
+    "question": "Factorise x² - 49.",
+    "options": ["(x - 7)(x + 7)", "(x - 49)(x + 1)", "(x - 7)²", "(x + 7)²"],
     "answer": 0
   },
   {
-    "question": "Choose the word opposite in meaning to 'Generous'.",
-    "options": ["Kind", "Selfish", "Helpful", "Friendly"],
+    "question": "Simplify (2x + 3)(2x - 3).",
+    "options": ["4x² + 9", "4x² - 9", "4x² - 12x + 9", "2x² - 9"],
     "answer": 1
   },
   {
-    "question": "Choose the antonym of 'Ancient'.",
-    "options": ["Old", "Historic", "Modern", "Traditional"],
-    "answer": 2
-  },
-  {
-    "question": "Which word is a homophone of 'Flour'?",
-    "options": ["Floor", "Flower", "Flow", "Flew"],
-    "answer": 1
-  },
-  {
-    "question": "Which of the following words is a homophone of 'Sea'?",
-    "options": ["See", "Say", "Saw", "She"],
+    "question": "Factorise 9a² - 16b².",
+    "options": ["(3a - 4b)(3a + 4b)", "(9a - 16b)(a + b)", "(3a - 4b)²", "(3a + 4b)²"],
     "answer": 0
   },
   {
-    "question": "Which pair of words are homonyms?",
-    "options": ["Write and right", "Bank (financial institution) and bank (river side)", "Sun and son", "Pair and pear"],
-    "answer": 1
-  },
-  {
-    "question": "A clause that cannot stand alone as a complete sentence is called a _____",
-    "options": ["Main clause", "Independent clause", "Dependent clause", "Coordinate clause"],
+    "question": "Find the 10th term of the arithmetic progression 3, 7, 11, 15, ...",
+    "options": ["35", "37", "39", "41"],
     "answer": 2
   },
   {
-    "question": "Identify the main clause in this sentence: Although it was raining, the children played outside.",
-    "options": ["Although it was raining", "The children played outside", "It was raining", "Although it was"],
+    "question": "Find the common difference of 12, 9, 6, 3, ...",
+    "options": ["3", "-3", "-6", "6"],
     "answer": 1
   },
   {
-    "question": "Which of the following is a noun phrase?",
-    "options": ["Running quickly", "The tall young man", "Because he came", "Very slowly"],
-    "answer": 1
-  },
-  {
-    "question": "Identify the phrase in this sentence: The boy in the blue shirt is my brother.",
-    "options": ["The boy", "In the blue shirt", "Is my brother", "My brother"],
-    "answer": 1
-  },
-  {
-    "question": "What does the idiom 'Once in a blue moon' mean?",
-    "options": ["Every day", "Very rarely", "At night", "Very quickly"],
-    "answer": 1
-  },
-  {
-    "question": "What does 'To spill the beans' mean?",
-    "options": ["To waste food", "To reveal a secret", "To cook a meal", "To make a mistake"],
-    "answer": 1
-  },
-  {
-    "question": "The expression 'A blessing in disguise' means _____",
-    "options": ["An obvious problem", "Something that seems bad but turns out good", "A dishonest person", "An unexpected punishment"],
-    "answer": 1
-  },
-  {
-    "question": "What does the idiom 'Hit the nail on the head' mean?",
-    "options": ["To injure someone", "To say exactly the right thing", "To make a serious mistake", "To work carelessly"],
-    "answer": 1
-  },
-  {
-    "question": "Choose the correct conjunction: I wanted to go out, _____ it was raining.",
-    "options": ["Because", "But", "Although", "Unless"],
-    "answer": 1
-  },
-  {
-    "question": "Neither John _____ Peter attended the meeting.",
-    "options": ["Or", "And", "Nor", "But"],
-    "answer": 2
-  },
-  {
-    "question": "You will not pass _____ you study hard.",
-    "options": ["Unless", "Because", "Although", "Since"],
+    "question": "Find the nth term of the sequence 5, 8, 11, 14, ...",
+    "options": ["3n + 2", "3n + 5", "5n + 3", "2n + 3"],
     "answer": 0
   },
   {
-    "question": "She is good _____ Mathematics.",
-    "options": ["In", "On", "At", "With"],
-    "answer": 2
-  },
-  {
-    "question": "The book is _____ the table.",
-    "options": ["At", "On", "Into", "Between"],
-    "answer": 1
-  },
-  {
-    "question": "The students have been waiting _____ two hours.",
-    "options": ["Since", "For", "At", "By"],
-    "answer": 1
-  },
-  {
-    "question": "Choose the correct preposition: The meeting will begin _____ 9 o'clock.",
-    "options": ["In", "On", "At", "By"],
-    "answer": 2
-  },
-  {
-    "question": "Which word has the same vowel sound as the word 'Ship'?",
-    "options": ["Sheep", "Sit", "Seat", "Shine"],
-    "answer": 1
-  },
-  {
-    "question": "Which word contains the /iː/ sound as in 'Seat'?",
-    "options": ["Sit", "Bit", "Beat", "Set"],
-    "answer": 2
-  },
-  {
-    "question": "Which of the following words has a different vowel sound?",
-    "options": ["Cat", "Hat", "Man", "Call"],
-    "answer": 3
-  },
-  {
-    "question": "Which word has a silent letter?",
-    "options": ["Knife", "Book", "Table", "Garden"],
+    "question": "Find the sum of the first 10 terms of 2, 4, 6, 8, ...",
+    "options": ["100", "110", "120", "90"],
     "answer": 0
   },
   {
-    "question": "Which word is stressed on the first syllable?",
-    "options": ["About", "Begin", "Teacher", "Agree"],
+    "question": "Evaluate 18 ÷ 3 × 2 + 4.",
+    "options": ["7", "10", "16", "20"],
     "answer": 2
   },
   {
-    "question": "Which word is stressed on the second syllable?",
-    "options": ["Table", "Doctor", "Arrive", "Beautiful"],
-    "answer": 2
-  },
-  {
-    "question": "In the word 'PHOtograph', which syllable receives the primary stress?",
-    "options": ["First", "Second", "Third", "Fourth"],
+    "question": "Evaluate 5 + 3 × (8 - 4).",
+    "options": ["17", "32", "20", "12"],
     "answer": 0
   },
   {
-    "question": "Which of these words has the same stress pattern as 'HAPpy'?",
-    "options": ["Begin", "Father", "About", "Relax"],
-    "answer": 1
-  },
-  {
-    "question": "Choose the correct pronunciation of the final sound in 'Books'.",
-    "options": ["/z/", "/s/", "/ɪz/", "/ʒ/"],
-    "answer": 1
-  },
-  {
-    "question": "Choose the correct pronunciation of the plural ending in 'Boxes'.",
-    "options": ["/s/", "/z/", "/ɪz/", "/d/"],
-    "answer": 2
-  },
-  {
-    "question": "Which word rhymes with 'Though'?",
-    "options": ["Through", "Throw", "Tough", "Thought"],
-    "answer": 1
-  },
-  {
-    "question": "Read the passage: 'Ade woke up early every morning to study for his final examination. Although his friends often invited him to play football, he remained focused on his studies. At the end of the examination, he obtained excellent results.' Why did Ade wake up early?",
-    "options": ["To play football", "To prepare for his examination", "To visit his friends", "To go to the market"],
-    "answer": 1
-  },
-  {
-    "question": "According to the passage in Question 50, what did Ade's friends often invite him to do?",
-    "options": ["Read books", "Attend a party", "Play football", "Visit the library"],
-    "answer": 2
-  },
-  {
-    "question": "What does the passage suggest about Ade?",
-    "options": ["He was lazy", "He was disciplined and determined", "He disliked education", "He was careless"],
-    "answer": 1
-  },
-  {
-    "question": "What happened at the end of the examination?",
-    "options": ["Ade failed", "Ade travelled abroad", "Ade obtained excellent results", "Ade stopped studying"],
-    "answer": 2
-  },
-  {
-    "question": "Which of the following best describes the main idea of the passage?",
-    "options": ["The importance of friendship", "The benefits of hard work and determination", "The dangers of playing football", "The need to travel"],
-    "answer": 1
-  },
-  {
-    "question": "Choose the correct sentence.",
-    "options": ["She don't like rice.", "She doesn't likes rice.", "She doesn't like rice.", "She not like rice."],
-    "answer": 2
-  },
-  {
-    "question": "Choose the correct question tag: You are coming tomorrow, _____?",
-    "options": ["Are you", "Aren't you", "Isn't it", "Don't you"],
-    "answer": 1
-  },
-  {
-    "question": "Choose the correct option: Each of the boys _____ a textbook.",
-    "options": ["Have", "Has", "Are having", "Were having"],
-    "answer": 1
-  },
-  {
-    "question": "Which sentence contains a relative clause?",
-    "options": ["The boy who won the prize is my cousin.", "She is very beautiful.", "He arrived yesterday.", "They played football."],
+    "question": "Evaluate 36 ÷ 6 + 4 × 3.",
+    "options": ["18", "30", "15", "24"],
     "answer": 0
   },
   {
-    "question": "Choose the correct word: The principal, together with the teachers, _____ attending the meeting.",
-    "options": ["Are", "Were", "Is", "Have"],
+    "question": "Evaluate 20 - 12 ÷ 3 + 2.",
+    "options": ["14", "16", "18", "12"],
+    "answer": 0
+  },
+  {
+    "question": "Calculate 2.35 + 4.78.",
+    "options": ["7.03", "7.13", "6.13", "7.23"],
+    "answer": 1
+  },
+  {
+    "question": "Calculate 12.56 + 8.79.",
+    "options": ["21.25", "21.35", "20.35", "22.35"],
+    "answer": 1
+  },
+  {
+    "question": "Find the product of 2.4 and 0.5.",
+    "options": ["1.0", "1.2", "1.5", "2.0"],
+    "answer": 1
+  },
+  {
+    "question": "Calculate 3.25 × 1.2.",
+    "options": ["3.50", "3.80", "3.90", "4.20"],
     "answer": 2
   },
   {
-    "question": "What is the function of the underlined conjunction in this sentence: 'I stayed at home because I was ill.'?",
-    "options": ["To show contrast", "To show reason", "To show choice", "To show addition"],
+    "question": "Solve 3x + 5 = 20.",
+    "options": ["3", "4", "5", "6"],
+    "answer": 2
+  },
+  {
+    "question": "Solve 2x - 7 = 11.",
+    "options": ["7", "8", "9", "10"],
+    "answer": 2
+  },
+  {
+    "question": "Solve 5(x - 2) = 20.",
+    "options": ["4", "5", "6", "7"],
+    "answer": 2
+  },
+  {
+    "question": "If 2x + 3 = x + 9, find x.",
+    "options": ["4", "5", "6", "7"],
+    "answer": 2
+  },
+  {
+    "question": "Solve x/3 + 2 = 7.",
+    "options": ["12", "15", "18", "21"],
     "answer": 1
+  },
+  {
+    "question": "Find the remainder when 17 is divided by 5.",
+    "options": ["1", "2", "3", "4"],
+    "answer": 1
+  },
+  {
+    "question": "What is the value of 23 mod 6?",
+    "options": ["3", "4", "5", "6"],
+    "answer": 0
+  },
+  {
+    "question": "If x ≡ 2 (mod 5), which of the following could be the value of x?",
+    "options": ["11", "12", "13", "14"],
+    "answer": 1
+  },
+  {
+    "question": "Find the remainder when 35 + 18 is divided by 7.",
+    "options": ["3", "4", "5", "6"],
+    "answer": 1
+  },
+  {
+    "question": "Convert 1011₂ to base ten.",
+    "options": ["9", "10", "11", "12"],
+    "answer": 2
+  },
+  {
+    "question": "Convert 25₁₀ to base two.",
+    "options": ["11001₂", "10101₂", "11100₂", "10011₂"],
+    "answer": 0
+  },
+  {
+    "question": "Convert 34₅ to base ten.",
+    "options": ["17", "19", "20", "21"],
+    "answer": 1
+  },
+  {
+    "question": "Express 19₁₀ in base three.",
+    "options": ["201₃", "202₃", "210₃", "211₃"],
+    "answer": 1
+  },
+  {
+    "question": "Add 101₂ and 11₂.",
+    "options": ["110₂", "111₂", "1000₂", "1010₂"],
+    "answer": 2
+  },
+  {
+    "question": "Evaluate 23₄ + 12₄.",
+    "options": ["31₄", "101₄", "102₄", "111₄"],
+    "answer": 1
+  },
+  {
+    "question": "Find x if 12₃ = x₁₀.",
+    "options": ["4", "5", "6", "7"],
+    "answer": 1
+  },
+  {
+    "question": "Solve 10ₓ = 12₄, where x is the base.",
+    "options": ["4", "5", "6", "7"],
+    "answer": 2
+  },
+  {
+    "question": "Solve 21ₓ = 13₅, where x is the base.",
+    "options": ["3", "4", "5", "6"],
+    "answer": 1
+  },
+  {
+    "question": "If 13ₓ = 8₁₀, find x.",
+    "options": ["4", "5", "6", "7"],
+    "answer": 0
+  },
+  {
+    "question": "Find the value of x if 24ₓ = 14₁₀.",
+    "options": ["3", "4", "5", "6"],
+    "answer": 1
+  },
+  {
+    "question": "Convert 1111₂ to base ten.",
+    "options": ["13", "14", "15", "16"],
+    "answer": 2
+  },
+  {
+    "question": "Evaluate 3⁴ ÷ 3² × 3.",
+    "options": ["9", "18", "27", "81"],
+    "answer": 2
+  },
+  {
+    "question": "Simplify √75 - √12.",
+    "options": ["3√3", "√3", "2√3", "5√3"],
+    "answer": 2
+  },
+  {
+    "question": "Find the 15th term of the arithmetic progression 4, 9, 14, 19, ...",
+    "options": ["69", "74", "79", "84"],
+    "answer": 1
+  },
+  {
+    "question": "Solve 4x + 6 = 2x + 18.",
+    "options": ["4", "5", "6", "7"],
+    "answer": 2
+  },
+  {
+    "question": "Calculate 0.25 × 0.8 + 1.5.",
+    "options": ["1.5", "1.6", "1.7", "1.8"],
+    "answer": 2
   }
-]
+    ]
