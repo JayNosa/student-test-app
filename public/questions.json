@@ -1,303 +1,483 @@
 
 [
   {
-    "question": "What is the SI unit of length?",
-    "options": ["Kilometre", "Metre", "Centimetre", "Millimetre"],
+    "question": "Find the LCM of 12 and 18.",
+    "options": ["24", "36", "48", "72"],
     "answer": 1
   },
   {
-    "question": "What is the SI unit of mass?",
-    "options": ["Gram", "Pound", "Kilogram", "Newton"],
+    "question": "Find the HCF of 24 and 36.",
+    "options": ["6", "8", "12", "18"],
     "answer": 2
   },
   {
-    "question": "Which instrument is used to measure the diameter of a thin wire accurately?",
-    "options": ["Metre rule", "Stopwatch", "Micrometer screw gauge", "Thermometer"],
+    "question": "Find the LCM of 8, 12 and 16.",
+    "options": ["24", "36", "48", "96"],
     "answer": 2
   },
   {
-    "question": "What is the SI unit of time?",
-    "options": ["Minute", "Hour", "Second", "Day"],
+    "question": "Find the HCF of 45, 60 and 75.",
+    "options": ["5", "10", "15", "20"],
     "answer": 2
   },
   {
-    "question": "Which of the following is a derived quantity?",
-    "options": ["Mass", "Length", "Time", "Velocity"],
-    "answer": 3
-  },
-  {
-    "question": "What is the SI unit of force?",
-    "options": ["Joule", "Newton", "Watt", "Pascal"],
-    "answer": 1
-  },
-  {
-    "question": "Convert 5 kilometres to metres.",
-    "options": ["500 m", "5000 m", "50,000 m", "500,000 m"],
-    "answer": 1
-  },
-  {
-    "question": "Convert 250 centimetres to metres.",
-    "options": ["25 m", "2.5 m", "0.25 m", "2500 m"],
-    "answer": 1
-  },
-  {
-    "question": "Convert 3.5 hours to seconds.",
-    "options": ["3600 s", "7200 s", "12600 s", "15000 s"],
+    "question": "Two bells ring at intervals of 6 minutes and 8 minutes. If they ring together now, after how many minutes will they ring together again?",
+    "options": ["12 minutes", "18 minutes", "24 minutes", "48 minutes"],
     "answer": 2
   },
   {
-    "question": "Convert 750 grams to kilograms.",
-    "options": ["7.5 kg", "0.075 kg", "0.75 kg", "75 kg"],
-    "answer": 2
-  },
-  {
-    "question": "A car travels 150 metres in 10 seconds. Calculate its speed.",
-    "options": ["10 m/s", "15 m/s", "20 m/s", "25 m/s"],
+    "question": "Express 60 as a product of its prime factors.",
+    "options": ["2 × 3 × 10", "2² × 3 × 5", "2 × 3² × 5", "2³ × 5"],
     "answer": 1
   },
   {
-    "question": "A cyclist covers 240 metres in 20 seconds. What is the average speed?",
-    "options": ["10 m/s", "12 m/s", "15 m/s", "20 m/s"],
-    "answer": 1
-  },
-  {
-    "question": "A vehicle travels at 20 m/s for 15 seconds. Calculate the distance covered.",
-    "options": ["200 m", "250 m", "300 m", "350 m"],
-    "answer": 2
-  },
-  {
-    "question": "A runner covers 400 metres in 50 seconds. Calculate the average speed.",
-    "options": ["5 m/s", "6 m/s", "8 m/s", "10 m/s"],
-    "answer": 2
-  },
-  {
-    "question": "What is the difference between speed and velocity?",
-    "options": ["Speed has direction while velocity does not", "Velocity has direction while speed does not", "Both are scalar quantities", "Both have no magnitude"],
-    "answer": 1
-  },
-  {
-    "question": "A student walks 100 metres east in 20 seconds. Calculate the average velocity.",
-    "options": ["2 m/s east", "5 m/s east", "10 m/s east", "20 m/s east"],
-    "answer": 1
-  },
-  {
-    "question": "A car changes its velocity from 10 m/s to 30 m/s in 5 seconds. Calculate its acceleration.",
-    "options": ["2 m/s²", "4 m/s²", "5 m/s²", "8 m/s²"],
-    "answer": 1
-  },
-  {
-    "question": "A body starts from rest and accelerates at 3 m/s² for 4 seconds. Find its final velocity.",
-    "options": ["7 m/s", "10 m/s", "12 m/s", "15 m/s"],
-    "answer": 2
-  },
-  {
-    "question": "A car moving at 25 m/s comes to rest in 5 seconds. Calculate its acceleration.",
-    "options": ["-5 m/s²", "-10 m/s²", "5 m/s²", "10 m/s²"],
+    "question": "Which of the following is the prime factorisation of 72?",
+    "options": ["2³ × 3²", "2² × 3³", "2 × 3 × 12", "2⁴ × 3"],
     "answer": 0
   },
   {
-    "question": "Convert 72 km/h to metres per second.",
-    "options": ["10 m/s", "15 m/s", "20 m/s", "25 m/s"],
-    "answer": 2
-  },
-  {
-    "question": "What is the formula for kinetic energy?",
-    "options": ["mgh", "mv", "½mv²", "Fd"],
-    "answer": 2
-  },
-  {
-    "question": "Calculate the kinetic energy of a 2 kg body moving at 4 m/s.",
-    "options": ["8 J", "12 J", "16 J", "32 J"],
-    "answer": 2
-  },
-  {
-    "question": "A 5 kg object moves at 6 m/s. Calculate its kinetic energy.",
-    "options": ["30 J", "60 J", "90 J", "180 J"],
-    "answer": 2
-  },
-  {
-    "question": "Calculate the kinetic energy of a 10 kg body moving at 3 m/s.",
-    "options": ["30 J", "45 J", "60 J", "90 J"],
-    "answer": 1
-  },
-  {
-    "question": "A body has a mass of 4 kg and kinetic energy of 200 J. Calculate its speed.",
-    "options": ["5 m/s", "10 m/s", "15 m/s", "20 m/s"],
-    "answer": 1
-  },
-  {
-    "question": "What is the formula for gravitational potential energy?",
-    "options": ["½mv²", "mgh", "F/t", "VI"],
-    "answer": 1
-  },
-  {
-    "question": "Calculate the potential energy of a 5 kg object raised to a height of 4 m. Take g = 10 m/s².",
-    "options": ["100 J", "150 J", "200 J", "250 J"],
-    "answer": 2
-  },
-  {
-    "question": "A 2 kg object is lifted through a height of 10 m. Calculate its potential energy. Take g = 10 m/s².",
-    "options": ["100 J", "150 J", "200 J", "250 J"],
-    "answer": 2
-  },
-  {
-    "question": "A 10 kg object has a potential energy of 500 J. Calculate its height above the ground. Take g = 10 m/s².",
-    "options": ["2 m", "5 m", "10 m", "20 m"],
-    "answer": 1
-  },
-  {
-    "question": "What happens to the kinetic energy of a moving object when its speed doubles?",
-    "options": ["It doubles", "It triples", "It becomes four times greater", "It remains constant"],
-    "answer": 2
-  },
-  {
-    "question": "What is the SI unit of electric current?",
-    "options": ["Volt", "Ampere", "Ohm", "Watt"],
-    "answer": 1
-  },
-  {
-    "question": "Which instrument is used to measure electric current?",
-    "options": ["Voltmeter", "Ammeter", "Thermometer", "Barometer"],
-    "answer": 1
-  },
-  {
-    "question": "A charge of 20 coulombs flows through a conductor in 5 seconds. Calculate the current.",
-    "options": ["2 A", "4 A", "5 A", "10 A"],
-    "answer": 1
-  },
-  {
-    "question": "A current of 3 A flows for 10 seconds. Calculate the charge transferred.",
-    "options": ["13 C", "20 C", "30 C", "40 C"],
-    "answer": 2
-  },
-  {
-    "question": "What is the SI unit of potential difference?",
-    "options": ["Ampere", "Coulomb", "Volt", "Joule"],
-    "answer": 2
-  },
-  {
-    "question": "Which instrument is used to measure potential difference?",
-    "options": ["Ammeter", "Voltmeter", "Ohmmeter", "Galvanometer"],
-    "answer": 1
-  },
-  {
-    "question": "A charge of 5 C gains 20 J of electrical energy. Calculate the potential difference.",
-    "options": ["2 V", "4 V", "5 V", "10 V"],
-    "answer": 1
-  },
-  {
-    "question": "A resistor has a resistance of 6 ohms and a current of 2 A flows through it. Calculate the potential difference.",
-    "options": ["3 V", "8 V", "12 V", "16 V"],
-    "answer": 2
-  },
-  {
-    "question": "A 12 V battery supplies a current of 2 A. Calculate the electrical power.",
-    "options": ["6 W", "12 W", "24 W", "36 W"],
-    "answer": 2
-  },
-  {
-    "question": "A 100 W electric bulb operates for 10 seconds. Calculate the electrical energy consumed.",
-    "options": ["100 J", "500 J", "1000 J", "2000 J"],
-    "answer": 2
-  },
-  {
-    "question": "What is the SI unit of momentum?",
-    "options": ["kg m/s", "Newton", "Joule", "Watt"],
+    "question": "Find the prime factorisation of 100.",
+    "options": ["2² × 5²", "2 × 5³", "2³ × 5", "2² × 5³"],
     "answer": 0
   },
   {
-    "question": "Calculate the momentum of a 5 kg object moving at 4 m/s.",
-    "options": ["10 kg m/s", "15 kg m/s", "20 kg m/s", "25 kg m/s"],
+    "question": "Which of these numbers is a prime number?",
+    "options": ["21", "27", "31", "39"],
     "answer": 2
   },
   {
-    "question": "A body of mass 2 kg moves at 10 m/s. Calculate its momentum.",
-    "options": ["5 kg m/s", "10 kg m/s", "20 kg m/s", "40 kg m/s"],
+    "question": "How many prime factors does 210 have?",
+    "options": ["2", "3", "4", "5"],
     "answer": 2
   },
   {
-    "question": "A force of 20 N acts on a body of mass 5 kg. Calculate its acceleration.",
-    "options": ["2 m/s²", "4 m/s²", "5 m/s²", "10 m/s²"],
+    "question": "Convert 3/4 to a percentage.",
+    "options": ["25%", "50%", "75%", "80%"],
+    "answer": 2
+  },
+  {
+    "question": "Convert 0.35 to a percentage.",
+    "options": ["3.5%", "35%", "53%", "350%"],
     "answer": 1
   },
   {
-    "question": "Calculate the force required to accelerate a 10 kg object at 3 m/s².",
-    "options": ["13 N", "20 N", "30 N", "40 N"],
-    "answer": 2
-  },
-  {
-    "question": "A force of 50 N acts on a body for 4 seconds. Calculate the impulse.",
-    "options": ["100 Ns", "150 Ns", "200 Ns", "250 Ns"],
-    "answer": 2
-  },
-  {
-    "question": "A body of mass 4 kg changes its velocity from 2 m/s to 8 m/s. Calculate the change in momentum.",
-    "options": ["12 kg m/s", "20 kg m/s", "24 kg m/s", "32 kg m/s"],
-    "answer": 2
-  },
-  {
-    "question": "What is the SI unit of power?",
-    "options": ["Joule", "Newton", "Watt", "Volt"],
-    "answer": 2
-  },
-  {
-    "question": "A machine does 600 J of work in 10 seconds. Calculate its power.",
-    "options": ["30 W", "40 W", "60 W", "100 W"],
-    "answer": 2
-  },
-  {
-    "question": "A motor has a power rating of 2 kW. Express this power in watts.",
-    "options": ["200 W", "2000 W", "20,000 W", "200,000 W"],
+    "question": "Express 40% as a fraction in its simplest form.",
+    "options": ["1/4", "2/5", "3/5", "4/5"],
     "answer": 1
   },
   {
-    "question": "A force of 20 N moves an object through 5 metres in the direction of the force. Calculate the work done.",
-    "options": ["25 J", "50 J", "100 J", "200 J"],
+    "question": "Convert 5/8 to a decimal.",
+    "options": ["0.525", "0.625", "0.725", "0.825"],
+    "answer": 1
+  },
+  {
+    "question": "Express 0.75 as a fraction in its simplest form.",
+    "options": ["1/2", "2/3", "3/4", "4/5"],
     "answer": 2
   },
   {
-    "question": "An electric heater operates at 240 V and draws a current of 5 A. Calculate its power.",
-    "options": ["245 W", "480 W", "1000 W", "1200 W"],
+    "question": "Convert 2/5 to a percentage.",
+    "options": ["20%", "25%", "40%", "50%"],
+    "answer": 2
+  },
+  {
+    "question": "Convert 125% to a decimal.",
+    "options": ["0.125", "1.25", "12.5", "125"],
+    "answer": 1
+  },
+  {
+    "question": "Express 0.2 as a percentage.",
+    "options": ["2%", "20%", "25%", "200%"],
+    "answer": 1
+  },
+  {
+    "question": "Calculate 7.2 ÷ 0.3.",
+    "options": ["2.4", "12", "24", "240"],
+    "answer": 2
+  },
+  {
+    "question": "Calculate 15.75 ÷ 2.5.",
+    "options": ["5.3", "6.3", "7.3", "8.3"],
+    "answer": 1
+  },
+  {
+    "question": "Calculate 4.8 ÷ 0.06.",
+    "options": ["8", "40", "80", "800"],
+    "answer": 2
+  },
+  {
+    "question": "Evaluate 2⁵.",
+    "options": ["10", "16", "25", "32"],
     "answer": 3
   },
   {
-    "question": "An electric appliance has a power rating of 500 W and operates for 2 hours. Calculate the energy consumed in kWh.",
-    "options": ["0.5 kWh", "1 kWh", "2 kWh", "5 kWh"],
-    "answer": 1
-  },
-  {
-    "question": "A 1000 W electric kettle operates for 60 seconds. Calculate the energy consumed.",
-    "options": ["1000 J", "6000 J", "30,000 J", "60,000 J"],
-    "answer": 3
-  },
-  {
-    "question": "Convert 2.5 megawatts to watts.",
-    "options": ["250 W", "2500 W", "250,000 W", "2,500,000 W"],
-    "answer": 3
-  },
-  {
-    "question": "Convert 4500 milliamperes to amperes.",
-    "options": ["0.45 A", "4.5 A", "45 A", "450 A"],
-    "answer": 1
-  },
-  {
-    "question": "Convert 0.005 kilometres to metres.",
-    "options": ["0.5 m", "5 m", "50 m", "500 m"],
-    "answer": 1
-  },
-  {
-    "question": "Convert 3.6 × 10⁶ joules to megajoules.",
-    "options": ["0.36 MJ", "3.6 MJ", "36 MJ", "360 MJ"],
-    "answer": 1
-  },
-  {
-    "question": "A vehicle travels 180 km in 3 hours. Calculate its average speed in km/h.",
-    "options": ["30 km/h", "45 km/h", "60 km/h", "90 km/h"],
+    "question": "Express 81 as a power of 3.",
+    "options": ["3²", "3³", "3⁴", "3⁵"],
     "answer": 2
   },
   {
-    "question": "Convert 90 km/h to metres per second.",
-    "options": ["15 m/s", "20 m/s", "25 m/s", "30 m/s"],
+    "question": "Simplify 2³ × 2⁴.",
+    "options": ["2⁷", "2¹²", "2¹", "2⁴"],
+    "answer": 0
+  },
+  {
+    "question": "Simplify 5⁶ ÷ 5².",
+    "options": ["5³", "5⁴", "5⁸", "5¹²"],
+    "answer": 1
+  },
+  {
+    "question": "Evaluate 4⁰.",
+    "options": ["0", "1", "4", "16"],
+    "answer": 1
+  },
+  {
+    "question": "Evaluate 3² + 2³ × 2.",
+    "options": ["25", "34", "40", "50"],
+    "answer": 1
+  },
+  {
+    "question": "Evaluate 48 ÷ (6 × 2) + 5.",
+    "options": ["7", "9", "11", "13"],
+    "answer": 1
+  },
+  {
+    "question": "Evaluate 20 - 4 × 3 + 8 ÷ 2.",
+    "options": ["8", "12", "16", "20"],
     "answer": 2
+  },
+  {
+    "question": "Evaluate (15 + 9) ÷ 3 × 2.",
+    "options": ["8", "12", "16", "18"],
+    "answer": 3
+  },
+  {
+    "question": "Evaluate 6 + 18 ÷ 3 × 2.",
+    "options": ["12", "18", "20", "24"],
+    "answer": 2
+  },
+  {
+    "question": "Estimate 49.8 × 19.7 by rounding each number to the nearest whole number.",
+    "options": ["900", "950", "1000", "1050"],
+    "answer": 2
+  },
+  {
+    "question": "Estimate 398 ÷ 19 by rounding to convenient numbers.",
+    "options": ["10", "20", "30", "40"],
+    "answer": 1
+  },
+  {
+    "question": "Estimate 19.6 + 31.8 + 48.2 by rounding each number to the nearest ten.",
+    "options": ["80", "90", "100", "110"],
+    "answer": 2
+  },
+  {
+    "question": "Round 7,846 to the nearest hundred.",
+    "options": ["7,800", "7,850", "7,900", "8,000"],
+    "answer": 0
+  },
+  {
+    "question": "Round 0.006784 to 2 significant figures.",
+    "options": ["0.0067", "0.0068", "0.0070", "0.00678"],
+    "answer": 1
+  },
+  {
+    "question": "Round 45.678 to 2 decimal places.",
+    "options": ["45.67", "45.68", "45.70", "45.60"],
+    "answer": 1
+  },
+  {
+    "question": "Round 8,765 to 2 significant figures.",
+    "options": ["8,700", "8,800", "8,760", "9,000"],
+    "answer": 1
+  },
+  {
+    "question": "Round 3.1469 to 3 decimal places.",
+    "options": ["3.146", "3.147", "3.150", "3.140"],
+    "answer": 1
+  },
+  {
+    "question": "Round 0.004567 to 2 significant figures.",
+    "options": ["0.0045", "0.0046", "0.00456", "0.0050"],
+    "answer": 1
+  },
+  {
+    "question": "Divide ₦600 in the ratio 2:3. What is the smaller share?",
+    "options": ["₦200", "₦240", "₦300", "₦360"],
+    "answer": 1
+  },
+  {
+    "question": "Simplify the ratio 24:36.",
+    "options": ["2:3", "3:4", "4:5", "6:9"],
+    "answer": 0
+  },
+  {
+    "question": "If boys and girls are in the ratio 3:5 and there are 40 students, how many are boys?",
+    "options": ["10", "15", "20", "25"],
+    "answer": 1
+  },
+  {
+    "question": "Share ₦900 in the ratio 4:5. Find the larger share.",
+    "options": ["₦400", "₦450", "₦500", "₦550"],
+    "answer": 2
+  },
+  {
+    "question": "If A:B = 2:3 and B:C = 4:5, find A:B:C.",
+    "options": ["2:3:5", "8:12:15", "4:6:5", "6:8:10"],
+    "answer": 1
+  },
+  {
+    "question": "Simplify 6x + 4x - 3x.",
+    "options": ["5x", "7x", "10x", "13x"],
+    "answer": 1
+  },
+  {
+    "question": "Expand 3(x + 4).",
+    "options": ["3x + 4", "3x + 7", "3x + 12", "7x"],
+    "answer": 2
+  },
+  {
+    "question": "Expand (x + 2)(x + 3).",
+    "options": ["x² + 5x + 6", "x² + 6x + 5", "x² + x + 6", "x² + 5"],
+    "answer": 0
+  },
+  {
+    "question": "Factorise x² + 7x + 12.",
+    "options": ["(x + 2)(x + 6)", "(x + 3)(x + 4)", "(x - 3)(x - 4)", "(x + 1)(x + 12)"],
+    "answer": 1
+  },
+  {
+    "question": "Factorise 6x + 12.",
+    "options": ["6(x + 2)", "3(x + 12)", "2(3x + 12)", "6(x + 12)"],
+    "answer": 0
+  },
+  {
+    "question": "Expand (2x - 3)(x + 4).",
+    "options": ["2x² + 5x - 12", "2x² + 11x - 12", "2x² - 5x + 12", "2x² + 8x - 3"],
+    "answer": 0
+  },
+  {
+    "question": "Factorise x² - 16.",
+    "options": ["(x - 8)(x + 2)", "(x - 4)(x + 4)", "(x - 4)²", "(x + 4)²"],
+    "answer": 1
+  },
+  {
+    "question": "Simplify 5a + 3b - 2a + 4b.",
+    "options": ["7a + 7b", "3a + 7b", "3a - b", "7a + b"],
+    "answer": 1
+  },
+  {
+    "question": "Simplify (8x² + 4x) - (3x² + 2x).",
+    "options": ["11x² + 6x", "5x² + 2x", "5x² + 6x", "5x² - 2x"],
+    "answer": 1
+  },
+  {
+    "question": "Multiply 3x by 4x².",
+    "options": ["7x³", "12x²", "12x³", "12x⁴"],
+    "answer": 2
+  },
+  {
+    "question": "Divide 18x³ by 6x.",
+    "options": ["3x", "3x²", "12x²", "3x³"],
+    "answer": 1
+  },
+  {
+    "question": "Simplify (12a²b) ÷ (3ab).",
+    "options": ["4ab", "4a", "4b", "9ab"],
+    "answer": 0
+  },
+  {
+    "question": "Evaluate 2x + 3y when x = 4 and y = 2.",
+    "options": ["10", "12", "14", "16"],
+    "answer": 2
+  },
+  {
+    "question": "Find the value of x² - 2x when x = 5.",
+    "options": ["10", "15", "20", "25"],
+    "answer": 2
+  },
+  {
+    "question": "Evaluate 3a² + 2b when a = 2 and b = 3.",
+    "options": ["12", "15", "18", "20"],
+    "answer": 2
+  },
+  {
+    "question": "Find the value of (m + n)² when m = 2 and n = 3.",
+    "options": ["10", "15", "20", "25"],
+    "answer": 3
+  },
+  {
+    "question": "Evaluate 2p² - 3q when p = 3 and q = 4.",
+    "options": ["6", "12", "18", "24"],
+    "answer": 1
+  },
+  {
+    "question": "Find the gradient of the line joining (2, 3) and (4, 7).",
+    "options": ["1", "2", "3", "4"],
+    "answer": 1
+  },
+  {
+    "question": "Find the gradient of the line y = 5x + 3.",
+    "options": ["3", "5", "8", "-5"],
+    "answer": 1
+  },
+  {
+    "question": "What is the gradient of a horizontal line?",
+    "options": ["0", "1", "-1", "Undefined"],
+    "answer": 0
+  },
+  {
+    "question": "Find the gradient of the line joining (1, 2) and (3, 8).",
+    "options": ["2", "3", "4", "6"],
+    "answer": 1
+  },
+  {
+    "question": "Find the equation of a straight line with gradient 2 and y-intercept 4.",
+    "options": ["y = 2x - 4", "y = 4x + 2", "y = 2x + 4", "y = 4x - 2"],
+    "answer": 2
+  },
+  {
+    "question": "Find the gradient of a line perpendicular to a line with gradient 2.",
+    "options": ["2", "-2", "1/2", "-1/2"],
+    "answer": 3
+  },
+  {
+    "question": "Find the distance between the points (0, 0) and (3, 4).",
+    "options": ["3 units", "4 units", "5 units", "7 units"],
+    "answer": 2
+  },
+  {
+    "question": "Find the distance between the parallel lines x = 2 and x = 7.",
+    "options": ["3 units", "5 units", "7 units", "9 units"],
+    "answer": 1
+  },
+  {
+    "question": "Find the distance between the parallel lines y = 3 and y = -4.",
+    "options": ["1 unit", "4 units", "7 units", "12 units"],
+    "answer": 2
+  },
+  {
+    "question": "Find the distance between the points (2, 1) and (5, 5).",
+    "options": ["4 units", "5 units", "6 units", "7 units"],
+    "answer": 1
+  },
+  {
+    "question": "Find the distance between the parallel lines 3x + 4y - 5 = 0 and 3x + 4y + 10 = 0.",
+    "options": ["2 units", "3 units", "4 units", "5 units"],
+    "answer": 1
+  },
+  {
+    "question": "Solve x² - 5x + 6 = 0.",
+    "options": ["x = 1 or 6", "x = 2 or 3", "x = -2 or -3", "x = 3 or 4"],
+    "answer": 1
+  },
+  {
+    "question": "Solve x² - 9 = 0.",
+    "options": ["x = 3 only", "x = -3 only", "x = ±3", "x = ±9"],
+    "answer": 2
+  },
+  {
+    "question": "Find the roots of x² + 5x + 6 = 0.",
+    "options": ["-2 and -3", "2 and 3", "-1 and -6", "1 and 6"],
+    "answer": 0
+  },
+  {
+    "question": "Solve 2x² - 8 = 0.",
+    "options": ["x = ±1", "x = ±2", "x = ±4", "x = 2 only"],
+    "answer": 1
+  },
+  {
+    "question": "What is the discriminant of x² - 4x + 4 = 0?",
+    "options": ["0", "4", "8", "16"],
+    "answer": 0
+  },
+  {
+    "question": "How many real roots does x² + 2x + 5 = 0 have?",
+    "options": ["Two distinct real roots", "One repeated real root", "No real roots", "Three real roots"],
+    "answer": 2
+  },
+  {
+    "question": "Solve 3x + 7 = 22.",
+    "options": ["3", "4", "5", "6"],
+    "answer": 2
+  },
+  {
+    "question": "Solve 5x - 9 = 16.",
+    "options": ["3", "4", "5", "6"],
+    "answer": 2
+  },
+  {
+    "question": "Solve 2(x + 3) = 14.",
+    "options": ["3", "4", "5", "7"],
+    "answer": 1
+  },
+  {
+    "question": "Solve 4x + 3 = 2x + 11.",
+    "options": ["2", "3", "4", "5"],
+    "answer": 2
+  },
+  {
+    "question": "Solve (x - 2)/3 = 4.",
+    "options": ["10", "12", "14", "16"],
+    "answer": 2
+  },
+  {
+    "question": "Solve 7x = 3x + 20.",
+    "options": ["4", "5", "6", "7"],
+    "answer": 1
+  },
+  {
+    "question": "Solve x/4 + 3 = 8.",
+    "options": ["12", "16", "20", "24"],
+    "answer": 2
+  },
+  {
+    "question": "Solve 2x - 5 = 3x + 4.",
+    "options": ["-9", "-1", "1", "9"],
+    "answer": 0
+  },
+  {
+    "question": "Solve the inequality x + 5 > 12.",
+    "options": ["x > 5", "x > 7", "x < 7", "x < 17"],
+    "answer": 1
+  },
+  {
+    "question": "Solve 3x < 18.",
+    "options": ["x < 6", "x > 6", "x < 15", "x > 15"],
+    "answer": 0
+  },
+  {
+    "question": "Solve 2x + 4 ≤ 12.",
+    "options": ["x ≤ 4", "x ≤ 5", "x ≥ 4", "x ≥ 8"],
+    "answer": 0
+  },
+  {
+    "question": "Solve 5x - 3 ≥ 12.",
+    "options": ["x ≥ 2", "x ≥ 3", "x ≤ 3", "x ≤ 5"],
+    "answer": 1
+  },
+  {
+    "question": "Solve -2x > 8.",
+    "options": ["x > -4", "x < -4", "x > 4", "x < 4"],
+    "answer": 1
+  },
+  {
+    "question": "Which of the following numbers satisfies x + 3 < 8?",
+    "options": ["6", "7", "5", "9"],
+    "answer": 2
+  },
+  {
+    "question": "Solve 2 < x + 1 ≤ 6.",
+    "options": ["1 < x ≤ 5", "2 < x ≤ 6", "1 ≤ x < 5", "3 < x ≤ 7"],
+    "answer": 0
+  },
+  {
+    "question": "Solve 3x - 2 > 10.",
+    "options": ["x > 2", "x > 3", "x > 4", "x < 4"],
+    "answer": 2
+  },
+  {
+    "question": "Solve -3x ≤ 12.",
+    "options": ["x ≤ -4", "x ≥ -4", "x ≤ 4", "x ≥ 4"],
+    "answer": 1
   }
 ]
