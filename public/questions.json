@@ -1,483 +1,303 @@
 
 [
   {
-    "question": "Find the LCM of 12 and 18.",
-    "options": ["24", "36", "48", "72"],
-    "answer": 1
-  },
-  {
-    "question": "Find the HCF of 24 and 36.",
-    "options": ["6", "8", "12", "18"],
-    "answer": 2
-  },
-  {
-    "question": "Find the LCM of 8, 12 and 16.",
-    "options": ["24", "36", "48", "96"],
-    "answer": 2
-  },
-  {
-    "question": "Find the HCF of 45, 60 and 75.",
-    "options": ["5", "10", "15", "20"],
-    "answer": 2
-  },
-  {
-    "question": "Two bells ring at intervals of 6 minutes and 8 minutes. If they ring together now, after how many minutes will they ring together again?",
-    "options": ["12 minutes", "18 minutes", "24 minutes", "48 minutes"],
-    "answer": 2
-  },
-  {
-    "question": "Express 60 as a product of its prime factors.",
-    "options": ["2 × 3 × 10", "2² × 3 × 5", "2 × 3² × 5", "2³ × 5"],
-    "answer": 1
-  },
-  {
-    "question": "Which of the following is the prime factorisation of 72?",
-    "options": ["2³ × 3²", "2² × 3³", "2 × 3 × 12", "2⁴ × 3"],
+    "question": "Divide 2x^2 + 5x + 3 by x + 1.",
+    "options": ["2x + 3", "2x - 3", "2x + 2", "x + 3"],
     "answer": 0
   },
   {
-    "question": "Find the prime factorisation of 100.",
-    "options": ["2² × 5²", "2 × 5³", "2³ × 5", "2² × 5³"],
+    "question": "Divide x^2 - 5x + 6 by x - 2.",
+    "options": ["x + 3", "x - 3", "x - 2", "x + 2"],
+    "answer": 1
+  },
+  {
+    "question": "Find the remainder when x^2 + 3x + 5 is divided by x - 1.",
+    "options": ["7", "8", "9", "10"],
+    "answer": 2
+  },
+  {
+    "question": "Divide 3x^3 + 2x^2 - 5x + 6 by x + 2. What is the quotient?",
+    "options": ["3x^2 - 4x + 3", "3x^2 + 4x - 3", "3x^2 - 4x + 3", "3x^2 - 4x + 5"],
     "answer": 0
   },
   {
-    "question": "Which of these numbers is a prime number?",
-    "options": ["21", "27", "31", "39"],
+    "question": "Find the remainder when 2x^3 - 3x^2 + 4x - 5 is divided by x - 2.",
+    "options": ["5", "7", "9", "11"],
     "answer": 2
   },
   {
-    "question": "How many prime factors does 210 have?",
-    "options": ["2", "3", "4", "5"],
+    "question": "Divide x^3 - 8 by x - 2.",
+    "options": ["x^2 + 2x + 4", "x^2 - 2x + 4", "x^2 + 4x + 2", "x^2 - 4x + 2"],
+    "answer": 0
+  },
+  {
+    "question": "If f(x) = x^3 - 2x + 4, find the remainder when f(x) is divided by x + 1.",
+    "options": ["3", "4", "5", "6"],
     "answer": 2
   },
   {
-    "question": "Convert 3/4 to a percentage.",
-    "options": ["25%", "50%", "75%", "80%"],
+    "question": "Divide 2x^3 + 3x^2 - 2x - 3 by x + 1.",
+    "options": ["2x^2 + x - 3", "2x^2 + x + 3", "2x^2 - x - 3", "2x^2 + 3x - 3"],
+    "answer": 0
+  },
+  {
+    "question": "Find the quotient when x^3 + 4x^2 + x - 6 is divided by x + 3.",
+    "options": ["x^2 + x - 2", "x^2 - x + 2", "x^2 + x + 2", "x^2 + 3x - 2"],
+    "answer": 0
+  },
+  {
+    "question": "If x - 2 is a factor of x^2 + kx - 6, find k.",
+    "options": ["-1", "0", "1", "2"],
+    "answer": 0
+  },
+  {
+    "question": "Expand (x + 2)^3 using the binomial theorem.",
+    "options": ["x^3 + 6x^2 + 12x + 8", "x^3 + 4x^2 + 8x + 8", "x^3 + 6x^2 + 8x + 8", "x^3 + 2x^2 + 4x + 8"],
+    "answer": 0
+  },
+  {
+    "question": "What is the coefficient of x^2 in the expansion of (x + 3)^4?",
+    "options": ["27", "36", "54", "81"],
     "answer": 2
   },
   {
-    "question": "Convert 0.35 to a percentage.",
-    "options": ["3.5%", "35%", "53%", "350%"],
+    "question": "Find the third term in the expansion of (2x + 1)^4.",
+    "options": ["24x^2", "16x^2", "12x^2", "8x^2"],
+    "answer": 0
+  },
+  {
+    "question": "How many terms are in the expansion of (x + 2)^6?",
+    "options": ["5", "6", "7", "8"],
+    "answer": 2
+  },
+  {
+    "question": "Find the coefficient of x^3 in the expansion of (x + 2)^5.",
+    "options": ["20", "40", "60", "80"],
     "answer": 1
   },
   {
-    "question": "Express 40% as a fraction in its simplest form.",
-    "options": ["1/4", "2/5", "3/5", "4/5"],
-    "answer": 1
+    "question": "Expand (1 + x)^4.",
+    "options": ["1 + 4x + 6x^2 + 4x^3 + x^4", "1 + 2x + 4x^2 + 4x^3 + x^4", "1 + 4x + 4x^2 + 6x^3 + x^4", "1 + 4x + 8x^2 + 4x^3 + x^4"],
+    "answer": 0
   },
   {
-    "question": "Convert 5/8 to a decimal.",
-    "options": ["0.525", "0.625", "0.725", "0.825"],
-    "answer": 1
-  },
-  {
-    "question": "Express 0.75 as a fraction in its simplest form.",
-    "options": ["1/2", "2/3", "3/4", "4/5"],
+    "question": "Find the coefficient of x^2 in (2 + x)^5.",
+    "options": ["40", "60", "80", "100"],
     "answer": 2
   },
   {
-    "question": "Convert 2/5 to a percentage.",
-    "options": ["20%", "25%", "40%", "50%"],
-    "answer": 2
-  },
-  {
-    "question": "Convert 125% to a decimal.",
-    "options": ["0.125", "1.25", "12.5", "125"],
+    "question": "What is the fourth term in the expansion of (x + 1)^5?",
+    "options": ["5x^2", "10x^2", "10x^3", "5x^3"],
     "answer": 1
   },
   {
-    "question": "Express 0.2 as a percentage.",
-    "options": ["2%", "20%", "25%", "200%"],
-    "answer": 1
-  },
-  {
-    "question": "Calculate 7.2 ÷ 0.3.",
-    "options": ["2.4", "12", "24", "240"],
+    "question": "Find the middle term in the expansion of (x + 2)^4.",
+    "options": ["16x^2", "24x^2", "32x^2", "48x^2"],
     "answer": 2
   },
   {
-    "question": "Calculate 15.75 ÷ 2.5.",
-    "options": ["5.3", "6.3", "7.3", "8.3"],
+    "question": "Using the binomial theorem, find the constant term in the expansion of (x^2 + 1/x)^3.",
+    "options": ["1", "3", "6", "9"],
     "answer": 1
   },
   {
-    "question": "Calculate 4.8 ÷ 0.06.",
-    "options": ["8", "40", "80", "800"],
+    "question": "Two fair coins are tossed simultaneously. What is the probability of obtaining two heads?",
+    "options": ["1/2", "1/3", "1/4", "3/4"],
     "answer": 2
   },
   {
-    "question": "Evaluate 2⁵.",
-    "options": ["10", "16", "25", "32"],
+    "question": "A fair die is rolled once. What is the probability of obtaining an even number?",
+    "options": ["1/6", "1/3", "1/2", "2/3"],
+    "answer": 2
+  },
+  {
+    "question": "Two fair dice are rolled. What is the probability that their sum is 7?",
+    "options": ["1/12", "1/6", "1/4", "1/3"],
+    "answer": 1
+  },
+  {
+    "question": "A coin is tossed three times. What is the probability of obtaining three heads?",
+    "options": ["1/2", "1/4", "1/6", "1/8"],
     "answer": 3
   },
   {
-    "question": "Express 81 as a power of 3.",
-    "options": ["3²", "3³", "3⁴", "3⁵"],
-    "answer": 2
+    "question": "If P(A) = 1/2 and P(B) = 1/3, and A and B are independent, find P(A and B).",
+    "options": ["1/5", "1/6", "1/3", "5/6"],
+    "answer": 1
   },
   {
-    "question": "Simplify 2³ × 2⁴.",
-    "options": ["2⁷", "2¹²", "2¹", "2⁴"],
+    "question": "A bag contains 4 red balls and 6 blue balls. Two balls are drawn without replacement. Find the probability that both are red.",
+    "options": ["2/15", "1/5", "4/15", "1/3"],
     "answer": 0
   },
   {
-    "question": "Simplify 5⁶ ÷ 5².",
-    "options": ["5³", "5⁴", "5⁸", "5¹²"],
-    "answer": 1
-  },
-  {
-    "question": "Evaluate 4⁰.",
-    "options": ["0", "1", "4", "16"],
-    "answer": 1
-  },
-  {
-    "question": "Evaluate 3² + 2³ × 2.",
-    "options": ["25", "34", "40", "50"],
-    "answer": 1
-  },
-  {
-    "question": "Evaluate 48 ÷ (6 × 2) + 5.",
-    "options": ["7", "9", "11", "13"],
-    "answer": 1
-  },
-  {
-    "question": "Evaluate 20 - 4 × 3 + 8 ÷ 2.",
-    "options": ["8", "12", "16", "20"],
+    "question": "A bag contains 3 green balls and 2 yellow balls. Two balls are drawn with replacement. Find the probability that both are green.",
+    "options": ["3/25", "6/25", "9/25", "12/25"],
     "answer": 2
   },
   {
-    "question": "Evaluate (15 + 9) ÷ 3 × 2.",
-    "options": ["8", "12", "16", "18"],
+    "question": "Two independent events A and B have probabilities 0.4 and 0.5 respectively. Find the probability that neither occurs.",
+    "options": ["0.1", "0.2", "0.3", "0.4"],
+    "answer": 2
+  },
+  {
+    "question": "A fair die is rolled twice. What is the probability of obtaining a 6 on both rolls?",
+    "options": ["1/6", "1/12", "1/18", "1/36"],
     "answer": 3
   },
   {
-    "question": "Evaluate 6 + 18 ÷ 3 × 2.",
-    "options": ["12", "18", "20", "24"],
-    "answer": 2
-  },
-  {
-    "question": "Estimate 49.8 × 19.7 by rounding each number to the nearest whole number.",
-    "options": ["900", "950", "1000", "1050"],
-    "answer": 2
-  },
-  {
-    "question": "Estimate 398 ÷ 19 by rounding to convenient numbers.",
-    "options": ["10", "20", "30", "40"],
+    "question": "A box contains 5 white and 3 black balls. Two balls are selected without replacement. Find the probability that the first is white and the second is black.",
+    "options": ["5/14", "15/56", "3/8", "5/8"],
     "answer": 1
   },
   {
-    "question": "Estimate 19.6 + 31.8 + 48.2 by rounding each number to the nearest ten.",
-    "options": ["80", "90", "100", "110"],
-    "answer": 2
-  },
-  {
-    "question": "Round 7,846 to the nearest hundred.",
-    "options": ["7,800", "7,850", "7,900", "8,000"],
+    "question": "Differentiate y = 3x^2 + 5x - 7 with respect to x.",
+    "options": ["6x + 5", "3x + 5", "6x - 7", "3x^2 + 5"],
     "answer": 0
   },
   {
-    "question": "Round 0.006784 to 2 significant figures.",
-    "options": ["0.0067", "0.0068", "0.0070", "0.00678"],
-    "answer": 1
-  },
-  {
-    "question": "Round 45.678 to 2 decimal places.",
-    "options": ["45.67", "45.68", "45.70", "45.60"],
-    "answer": 1
-  },
-  {
-    "question": "Round 8,765 to 2 significant figures.",
-    "options": ["8,700", "8,800", "8,760", "9,000"],
-    "answer": 1
-  },
-  {
-    "question": "Round 3.1469 to 3 decimal places.",
-    "options": ["3.146", "3.147", "3.150", "3.140"],
-    "answer": 1
-  },
-  {
-    "question": "Round 0.004567 to 2 significant figures.",
-    "options": ["0.0045", "0.0046", "0.00456", "0.0050"],
-    "answer": 1
-  },
-  {
-    "question": "Divide ₦600 in the ratio 2:3. What is the smaller share?",
-    "options": ["₦200", "₦240", "₦300", "₦360"],
-    "answer": 1
-  },
-  {
-    "question": "Simplify the ratio 24:36.",
-    "options": ["2:3", "3:4", "4:5", "6:9"],
+    "question": "Find the derivative of y = 4x^3 - 2x^2 + 6.",
+    "options": ["12x^2 - 4x", "12x^2 - 2x", "4x^2 - 4x", "12x^3 - 4x"],
     "answer": 0
   },
   {
-    "question": "If boys and girls are in the ratio 3:5 and there are 40 students, how many are boys?",
-    "options": ["10", "15", "20", "25"],
-    "answer": 1
-  },
-  {
-    "question": "Share ₦900 in the ratio 4:5. Find the larger share.",
-    "options": ["₦400", "₦450", "₦500", "₦550"],
-    "answer": 2
-  },
-  {
-    "question": "If A:B = 2:3 and B:C = 4:5, find A:B:C.",
-    "options": ["2:3:5", "8:12:15", "4:6:5", "6:8:10"],
-    "answer": 1
-  },
-  {
-    "question": "Simplify 6x + 4x - 3x.",
-    "options": ["5x", "7x", "10x", "13x"],
-    "answer": 1
-  },
-  {
-    "question": "Expand 3(x + 4).",
-    "options": ["3x + 4", "3x + 7", "3x + 12", "7x"],
-    "answer": 2
-  },
-  {
-    "question": "Expand (x + 2)(x + 3).",
-    "options": ["x² + 5x + 6", "x² + 6x + 5", "x² + x + 6", "x² + 5"],
-    "answer": 0
-  },
-  {
-    "question": "Factorise x² + 7x + 12.",
-    "options": ["(x + 2)(x + 6)", "(x + 3)(x + 4)", "(x - 3)(x - 4)", "(x + 1)(x + 12)"],
-    "answer": 1
-  },
-  {
-    "question": "Factorise 6x + 12.",
-    "options": ["6(x + 2)", "3(x + 12)", "2(3x + 12)", "6(x + 12)"],
-    "answer": 0
-  },
-  {
-    "question": "Expand (2x - 3)(x + 4).",
-    "options": ["2x² + 5x - 12", "2x² + 11x - 12", "2x² - 5x + 12", "2x² + 8x - 3"],
-    "answer": 0
-  },
-  {
-    "question": "Factorise x² - 16.",
-    "options": ["(x - 8)(x + 2)", "(x - 4)(x + 4)", "(x - 4)²", "(x + 4)²"],
-    "answer": 1
-  },
-  {
-    "question": "Simplify 5a + 3b - 2a + 4b.",
-    "options": ["7a + 7b", "3a + 7b", "3a - b", "7a + b"],
-    "answer": 1
-  },
-  {
-    "question": "Simplify (8x² + 4x) - (3x² + 2x).",
-    "options": ["11x² + 6x", "5x² + 2x", "5x² + 6x", "5x² - 2x"],
-    "answer": 1
-  },
-  {
-    "question": "Multiply 3x by 4x².",
-    "options": ["7x³", "12x²", "12x³", "12x⁴"],
-    "answer": 2
-  },
-  {
-    "question": "Divide 18x³ by 6x.",
-    "options": ["3x", "3x²", "12x²", "3x³"],
-    "answer": 1
-  },
-  {
-    "question": "Simplify (12a²b) ÷ (3ab).",
-    "options": ["4ab", "4a", "4b", "9ab"],
-    "answer": 0
-  },
-  {
-    "question": "Evaluate 2x + 3y when x = 4 and y = 2.",
-    "options": ["10", "12", "14", "16"],
-    "answer": 2
-  },
-  {
-    "question": "Find the value of x² - 2x when x = 5.",
-    "options": ["10", "15", "20", "25"],
-    "answer": 2
-  },
-  {
-    "question": "Evaluate 3a² + 2b when a = 2 and b = 3.",
-    "options": ["12", "15", "18", "20"],
-    "answer": 2
-  },
-  {
-    "question": "Find the value of (m + n)² when m = 2 and n = 3.",
-    "options": ["10", "15", "20", "25"],
+    "question": "If y = x^4, find dy/dx.",
+    "options": ["x^3", "2x^3", "3x^3", "4x^3"],
     "answer": 3
   },
   {
-    "question": "Evaluate 2p² - 3q when p = 3 and q = 4.",
-    "options": ["6", "12", "18", "24"],
+    "question": "Differentiate y = 5/x with respect to x.",
+    "options": ["5/x^2", "-5/x^2", "-5/x", "5x"],
     "answer": 1
   },
   {
-    "question": "Find the gradient of the line joining (2, 3) and (4, 7).",
+    "question": "Find the gradient of the curve y = x^2 + 3x at x = 2.",
+    "options": ["5", "6", "7", "8"],
+    "answer": 2
+  },
+  {
+    "question": "Differentiate y = (2x + 3)^2.",
+    "options": ["4x + 6", "8x + 12", "4x + 3", "8x + 6"],
+    "answer": 1
+  },
+  {
+    "question": "Find the derivative of y = 3x^5 - 4x^3 + 2x.",
+    "options": ["15x^4 - 12x^2 + 2", "15x^4 - 4x^2 + 2", "3x^4 - 12x^2 + 2", "15x^5 - 12x^3 + 2"],
+    "answer": 0
+  },
+  {
+    "question": "If y = 2x^2 - 8x + 5, at what value of x is the gradient zero?",
     "options": ["1", "2", "3", "4"],
     "answer": 1
   },
   {
-    "question": "Find the gradient of the line y = 5x + 3.",
-    "options": ["3", "5", "8", "-5"],
+    "question": "Find the second derivative of y = x^3 + 2x^2.",
+    "options": ["3x^2 + 4x", "6x + 4", "6x^2 + 4", "6x + 2"],
     "answer": 1
   },
   {
-    "question": "What is the gradient of a horizontal line?",
-    "options": ["0", "1", "-1", "Undefined"],
+    "question": "The displacement of a particle is s = t^3 - 4t^2 + 5t. Find its velocity when t = 2.",
+    "options": ["-1", "0", "1", "2"],
+    "answer": 1
+  },
+  {
+    "question": "Integrate 6x^2 with respect to x.",
+    "options": ["2x^3 + C", "6x^3 + C", "3x^2 + C", "2x^2 + C"],
     "answer": 0
   },
   {
-    "question": "Find the gradient of the line joining (1, 2) and (3, 8).",
-    "options": ["2", "3", "4", "6"],
-    "answer": 1
-  },
-  {
-    "question": "Find the equation of a straight line with gradient 2 and y-intercept 4.",
-    "options": ["y = 2x - 4", "y = 4x + 2", "y = 2x + 4", "y = 4x - 2"],
-    "answer": 2
-  },
-  {
-    "question": "Find the gradient of a line perpendicular to a line with gradient 2.",
-    "options": ["2", "-2", "1/2", "-1/2"],
-    "answer": 3
-  },
-  {
-    "question": "Find the distance between the points (0, 0) and (3, 4).",
-    "options": ["3 units", "4 units", "5 units", "7 units"],
-    "answer": 2
-  },
-  {
-    "question": "Find the distance between the parallel lines x = 2 and x = 7.",
-    "options": ["3 units", "5 units", "7 units", "9 units"],
-    "answer": 1
-  },
-  {
-    "question": "Find the distance between the parallel lines y = 3 and y = -4.",
-    "options": ["1 unit", "4 units", "7 units", "12 units"],
-    "answer": 2
-  },
-  {
-    "question": "Find the distance between the points (2, 1) and (5, 5).",
-    "options": ["4 units", "5 units", "6 units", "7 units"],
-    "answer": 1
-  },
-  {
-    "question": "Find the distance between the parallel lines 3x + 4y - 5 = 0 and 3x + 4y + 10 = 0.",
-    "options": ["2 units", "3 units", "4 units", "5 units"],
-    "answer": 1
-  },
-  {
-    "question": "Solve x² - 5x + 6 = 0.",
-    "options": ["x = 1 or 6", "x = 2 or 3", "x = -2 or -3", "x = 3 or 4"],
-    "answer": 1
-  },
-  {
-    "question": "Solve x² - 9 = 0.",
-    "options": ["x = 3 only", "x = -3 only", "x = ±3", "x = ±9"],
-    "answer": 2
-  },
-  {
-    "question": "Find the roots of x² + 5x + 6 = 0.",
-    "options": ["-2 and -3", "2 and 3", "-1 and -6", "1 and 6"],
+    "question": "Find the integral of 4x^3 - 2x with respect to x.",
+    "options": ["x^4 - x^2 + C", "12x^2 - 2 + C", "x^4 - 2x^2 + C", "4x^4 - x^2 + C"],
     "answer": 0
   },
   {
-    "question": "Solve 2x² - 8 = 0.",
-    "options": ["x = ±1", "x = ±2", "x = ±4", "x = 2 only"],
+    "question": "Evaluate the integral of 5 with respect to x.",
+    "options": ["5 + C", "5x + C", "x^5 + C", "5x^2 + C"],
     "answer": 1
   },
   {
-    "question": "What is the discriminant of x² - 4x + 4 = 0?",
-    "options": ["0", "4", "8", "16"],
+    "question": "Find the integral of 3x^2 + 4x with respect to x.",
+    "options": ["x^3 + 2x^2 + C", "6x + 4 + C", "3x^3 + 4x^2 + C", "x^3 + 4x^2 + C"],
     "answer": 0
   },
   {
-    "question": "How many real roots does x² + 2x + 5 = 0 have?",
-    "options": ["Two distinct real roots", "One repeated real root", "No real roots", "Three real roots"],
+    "question": "Evaluate the definite integral of 2x from x = 0 to x = 3.",
+    "options": ["3", "6", "9", "12"],
     "answer": 2
   },
   {
-    "question": "Solve 3x + 7 = 22.",
+    "question": "Integrate 1/x with respect to x.",
+    "options": ["x^2/2 + C", "ln|x| + C", "1/x^2 + C", "e^x + C"],
+    "answer": 1
+  },
+  {
+    "question": "Find the integral of 8x^3 with respect to x.",
+    "options": ["2x^4 + C", "8x^4 + C", "4x^2 + C", "24x^2 + C"],
+    "answer": 0
+  },
+  {
+    "question": "Evaluate the integral of (3x^2 + 2) from x = 1 to x = 2.",
+    "options": ["5", "7", "9", "11"],
+    "answer": 2
+  },
+  {
+    "question": "If dy/dx = 6x and y = 5 when x = 1, find y.",
+    "options": ["3x^2 + 2", "6x^2 - 1", "3x^2 + 5", "6x + 5"],
+    "answer": 0
+  },
+  {
+    "question": "Find the area under the curve y = 2x between x = 0 and x = 4.",
+    "options": ["8 square units", "12 square units", "16 square units", "20 square units"],
+    "answer": 2
+  },
+  {
+    "question": "If f(x) = 2x + 3, find f(4).",
+    "options": ["9", "10", "11", "12"],
+    "answer": 2
+  },
+  {
+    "question": "Given f(x) = x^2 - 1, find f(-3).",
+    "options": ["6", "7", "8", "9"],
+    "answer": 1
+  },
+  {
+    "question": "If f(x) = 3x - 5, find the value of x when f(x) = 10.",
     "options": ["3", "4", "5", "6"],
     "answer": 2
   },
   {
-    "question": "Solve 5x - 9 = 16.",
-    "options": ["3", "4", "5", "6"],
-    "answer": 2
-  },
-  {
-    "question": "Solve 2(x + 3) = 14.",
-    "options": ["3", "4", "5", "7"],
+    "question": "Which of the following relations is a function?",
+    "options": ["{(1,2), (1,3), (2,4)}", "{(1,2), (2,3), (3,4)}", "{(1,2), (2,3), (2,4)}", "{(1,1), (1,2), (1,3)}"],
     "answer": 1
   },
   {
-    "question": "Solve 4x + 3 = 2x + 11.",
-    "options": ["2", "3", "4", "5"],
+    "question": "Find the domain of f(x) = 1/(x - 3) over the real numbers.",
+    "options": ["All real numbers", "x > 3", "All real numbers except x = 3", "x < 3"],
     "answer": 2
   },
   {
-    "question": "Solve (x - 2)/3 = 4.",
-    "options": ["10", "12", "14", "16"],
+    "question": "If f(x) = x + 2 and g(x) = 2x, find f(g(3)).",
+    "options": ["6", "7", "8", "9"],
     "answer": 2
   },
   {
-    "question": "Solve 7x = 3x + 20.",
-    "options": ["4", "5", "6", "7"],
+    "question": "If f(x) = 2x - 1, find the inverse function f^(-1)(x).",
+    "options": ["(x - 1)/2", "(x + 1)/2", "2x + 1", "2x - 1"],
     "answer": 1
   },
   {
-    "question": "Solve x/4 + 3 = 8.",
-    "options": ["12", "16", "20", "24"],
-    "answer": 2
+    "question": "A mapping sends 1 to 3, 2 to 5, 3 to 7 and 4 to 9. What is the rule?",
+    "options": ["f(x) = x + 2", "f(x) = 2x + 1", "f(x) = 3x", "f(x) = x^2 + 2"],
+    "answer": 1
   },
   {
-    "question": "Solve 2x - 5 = 3x + 4.",
-    "options": ["-9", "-1", "1", "9"],
+    "question": "If f(x) = x^2, what is the range when the domain is {-2, -1, 0, 1, 2}?",
+    "options": ["{0, 1, 2}", "{0, 1, 4}", "{-4, -1, 0, 1, 4}", "{1, 2, 4}"],
+    "answer": 1
+  },
+  {
+    "question": "If f(x) = 2x + 1 and g(x) = x - 3, find (f composed with g)(x).",
+    "options": ["2x - 5", "2x + 4", "2x - 2", "2x + 5"],
     "answer": 0
-  },
-  {
-    "question": "Solve the inequality x + 5 > 12.",
-    "options": ["x > 5", "x > 7", "x < 7", "x < 17"],
-    "answer": 1
-  },
-  {
-    "question": "Solve 3x < 18.",
-    "options": ["x < 6", "x > 6", "x < 15", "x > 15"],
-    "answer": 0
-  },
-  {
-    "question": "Solve 2x + 4 ≤ 12.",
-    "options": ["x ≤ 4", "x ≤ 5", "x ≥ 4", "x ≥ 8"],
-    "answer": 0
-  },
-  {
-    "question": "Solve 5x - 3 ≥ 12.",
-    "options": ["x ≥ 2", "x ≥ 3", "x ≤ 3", "x ≤ 5"],
-    "answer": 1
-  },
-  {
-    "question": "Solve -2x > 8.",
-    "options": ["x > -4", "x < -4", "x > 4", "x < 4"],
-    "answer": 1
-  },
-  {
-    "question": "Which of the following numbers satisfies x + 3 < 8?",
-    "options": ["6", "7", "5", "9"],
-    "answer": 2
-  },
-  {
-    "question": "Solve 2 < x + 1 ≤ 6.",
-    "options": ["1 < x ≤ 5", "2 < x ≤ 6", "1 ≤ x < 5", "3 < x ≤ 7"],
-    "answer": 0
-  },
-  {
-    "question": "Solve 3x - 2 > 10.",
-    "options": ["x > 2", "x > 3", "x > 4", "x < 4"],
-    "answer": 2
-  },
-  {
-    "question": "Solve -3x ≤ 12.",
-    "options": ["x ≤ -4", "x ≥ -4", "x ≤ 4", "x ≥ 4"],
-    "answer": 1
   }
 ]
